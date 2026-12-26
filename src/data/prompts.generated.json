@@ -1,0 +1,745 @@
+[
+  {
+    "id": "001",
+    "slug": "pop-in-motion-prompt",
+    "name": "Pop-in",
+    "pack": "motion",
+    "category": "entrances-text",
+    "prompt": "Bring the logo in with a pop-in, about 0.4 s, with a slight overshoot.",
+    "spec": [
+      "One pop per 2.35 s (twice per 4.7 s cycle: a star on coral first, then a heart on blue).",
+      "Icon: 116 px rounded square (radius 30). From 0.28 s, scale 0→1 with a spring: 1 − e^(−6.5t)·cos(15t), peaking at about 1.26.",
+      "At the same time, rotation −0.35 rad (about −20°) → 0 with a spring: 1 − e^(−6t)·cos(11t).",
+      "Badge: yellow circle, radius 25, with \"1\", at the icon's top-right (+52, −52). Starts at 0.62 s with spring 1 − e^(−7t)·cos(17t).",
+      "Exit: 1.86–2.12 s. Scale is multiplied by (1 − backIn, s = 2.2), so it swells slightly and then shrinks to 0.",
+      "Floor shadow: 62 × 8 ellipse that scales with the icon (clamped to 0–1)."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "pop-in motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "002",
+    "slug": "stagger-motion-prompt",
+    "name": "Stagger",
+    "pack": "motion",
+    "category": "entrances-text",
+    "prompt": "Bring in the five cards with a stagger, 0.08 s apart, left to right.",
+    "spec": [
+      "One pass per 2.35 s. Seven bars (width 44, gap 20, heights 52, 84, 68, 112, 92, 136, 158), coloured blue, coral, yellow, mint in rotation.",
+      "Bar i (0-based) starts at 0.15 + 0.12·i s and grows from 0 to full height in 0.5 s with backOut (s = 2.6), anchored at the baseline, overshooting and settling.",
+      "White dot (radius 6.5, 16 px above the bar top): starts 0.34 s after its bar with spring 1 − e^(−7t)·cos(16t).",
+      "Exit: bars shrink with cubic ease-in over 0.26 s starting at 1.78 + 0.045·i s; dots vanish first, over 0.2 s from 1.70 + 0.045·i s."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "stagger motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "003",
+    "slug": "burst-motion-prompt",
+    "name": "Burst",
+    "pack": "motion",
+    "category": "entrances-text",
+    "prompt": "Add a burst around the heart the moment it appears: 8 short lines that fade in 0.3 s.",
+    "spec": [
+      "One burst per 2.35 s. A heart (size 46, 7 px outline) sits in the centre.",
+      "Anticipation: 0.3–0.5 s, scale 1→0.7 (quadratic ease-in-out).",
+      "Trigger at 0.5 s: the heart fills with coral and scale returns 0.7→1 with spring 1 − e^(−6.5t)·cos(16t).",
+      "Ring: yellow, radius 44→90 while line width goes 16→0, over 0.6 s with quintic ease-out.",
+      "10 radial lines (yellow/mint alternating, width 9): outer end radius 64→130 (y scaled 0.82); length 36 shrinks to 0 between 0.22 and 0.7 s after the trigger.",
+      "10 dots (coral/blue alternating, radius 8→4.8): radius 58→150 on an ellipse (x ×1.45, y ×0.78), fading out 0.3–0.72 s after the trigger. The heart fill fades at 1.92–2.2 s."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "burst motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "004",
+    "slug": "line-draw-motion-prompt",
+    "name": "Line draw",
+    "pack": "motion",
+    "category": "entrances-text",
+    "prompt": "Reveal the chart line with a line draw from the left, over 1.2 s.",
+    "spec": [
+      "One pass per 4.7 s. Drawn as a trim path: animate the visible range (start fraction to end fraction) of each stroke.",
+      "Axes (L shape, width 6) draw at 0.08–0.7 s; the line (mint, width 11, a smooth curve through 7 points, round caps) draws at 0.4–1.95 s. Both use cubic ease-in-out.",
+      "While drawing, a yellow dot (radius 12, white centre radius 5) rides the leading tip.",
+      "Arrowhead: opens at 1.9–2.2 s with backOut (s = 2.5); wings 26 long, 20 wide.",
+      "A coral circle (radius 26, width 7) is drawn around one peak at 2.2–2.8 s, clockwise from the top.",
+      "Erase: circle 3.5–4.0 s, line 3.65–4.45 s, axes 3.85–4.55 s, each shrinking from its starting end. The arrowhead fades at 4.3–4.45 s."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "line draw motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "005",
+    "slug": "mask-reveal-motion-prompt",
+    "name": "Mask reveal",
+    "pack": "motion",
+    "category": "entrances-text",
+    "prompt": "Bring the title in with a mask reveal from below, 0.6 s, each line slightly after the one before.",
+    "spec": [
+      "One pass per 2.35 s. Divider line (coral, 380 × 6, y = 124): grows from the centre at 0.1–0.5 s (cubic ease-in-out), shrinks away at 2.05–2.3 s.",
+      "Top text (bold 98 px, white): clipped to the area above the line (y 8–119); moves up into place from 120 px below at 0.35–1.0 s, quintic ease-out.",
+      "Bottom text (32 px, yellow): clipped to the area below the line (y 129–181); moves down into place from 60 px above at 0.55–1.15 s, quintic ease-out.",
+      "Exit: top text moves 150 px up at 1.7–2.05 s (backIn, s = 1.2, dipping slightly first); bottom text moves 70 px down at 1.75–2.05 s (cubic ease-in).",
+      "Opacity never changes; the text is hidden only by leaving the clip area."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "mask reveal motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "006",
+    "slug": "typewriter-motion-prompt",
+    "name": "Typewriter",
+    "pack": "motion",
+    "category": "entrances-text",
+    "prompt": "Show this sentence with a typewriter effect, 0.05 s per character, with a cursor at the end.",
+    "spec": [
+      "One pass per 4.7 s. Nine characters appear in a white input field (471 × 92, radius 30), one every 0.24 s starting at 0.3 s (typing ends at 2.46 s).",
+      "Each new character settles from scale 1.35 to 1: 1 + 0.35·e^(−16t).",
+      "Cursor (coral, 5 × 44) sits after the last character: solid while typing, otherwise blinking with a 0.94 s period (on for 0.5 s).",
+      "Send button (radius 30): grey, then a blue disc appears from 2.58 s with spring 1 − e^(−6.5t)·cos(15t).",
+      "Press: the button shrinks by up to 20% at 2.96–3.21 s (half sine). At 3.13–3.41 s the text moves 70 px up while fading out.",
+      "The cursor returns to the start once the text is half faded (about 3.27 s); at 3.51–3.81 s the blue fades."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "typewriter motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "007",
+    "slug": "count-up-motion-prompt",
+    "name": "Count-up",
+    "pack": "motion",
+    "category": "entrances-text",
+    "prompt": "Count the figure up from 0 to 1,280 in 1.5 s, slowing down at the end.",
+    "spec": [
+      "One pass per 4.7 s. Fades in at 0.1–0.4 s and out at 4.0–4.4 s.",
+      "Number (bold 104 px): 0→2,480 over 0.45–2.9 s. Value = round(target × (1 − (1 − p)^4)): fast at first, slow at the end.",
+      "Thousands separator included. Every digit has the same width and the number is right-aligned, so it does not jitter sideways.",
+      "Lands at 2.9 s: colour switches white→yellow and scale does a small bounce, 1 + 0.07·e^(−7t)·cos(15t).",
+      "Up-arrow chip on the left (mint circle, radius 34): appears from 0.35 s with spring 1 − e^(−7t)·cos(14t); while counting it shakes vertically by 6 px × (1 − p)^3 × sin(30u).",
+      "Bar below (330 × 12, blue→mint gradient): fills in proportion to value ÷ target."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "count-up motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "008",
+    "slug": "kinetic-typography-motion-prompt",
+    "name": "Kinetic typography",
+    "pack": "motion",
+    "category": "entrances-text",
+    "prompt": "Turn this narration into kinetic typography: make the stressed words larger and land them on the beat.",
+    "spec": [
+      "Four words, 1.175 s each (bold 88 px). Each exits in its last 0.2 s, fading out while moving 46 px up (cubic ease-in).",
+      "Stretch (blue): horizontal scale 0.3→1 with spring 1 − e^(−4.2t)·cos(12t); vertical scale is 1/√(horizontal).",
+      "Bounce (yellow): characters staggered by 0.1 s; height 78 px × |sin(πt/0.4)| × e^(−2.6t); squashed vertically by up to 16% at each contact.",
+      "Spin (mint): characters staggered by 0.12 s; rotation −360°→0° over 0.62 s with backOut (s = 1.3); scale 0→1 over 0.25 s, cubic ease-out.",
+      "Slam (coral, 100 px, slanted): scale 3.4→1 at 0.02–0.2 s with cubic ease-in.",
+      "After impact: horizontal shake 10 px × e^(−9t) × sin(38t), vertical squash 20% × e^(−11t), and 8 radial lines for 0.4 s."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "kinetic typography motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "009",
+    "slug": "easing-motion-prompt",
+    "name": "Easing",
+    "pack": "motion",
+    "category": "motion-polish",
+    "prompt": "Add easing to this move: ease-out, slowing down as it stops.",
+    "spec": [
+      "One round trip per 4.7 s. Two 62 px squares (radius 16) travel 316 px horizontally: out at 0.2–1.75 s (1.55 s), hold 0.8 s, back at 2.55–4.1 s.",
+      "Top (constant): linear motion; shape and colour never change.",
+      "Bottom (eased): cubic-bezier(.86, 0, .14, 1). Slow start, very fast middle, slow stop.",
+      "The bottom square stretches horizontally up to 1.5× and flattens to 0.8× in proportion to speed (speed ÷ 3.6, clamped to 0–1).",
+      "Behind it: 3 speed lines (up to 150 px × 0.8–1.25) and 4 ghost copies lagging 0.035 s each.",
+      "Each rail shows 12 dots marking positions at equal time intervals (evenly spaced on top, bunched at both ends below)."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "easing motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "010",
+    "slug": "overshoot-motion-prompt",
+    "name": "Overshoot",
+    "pack": "motion",
+    "category": "motion-polish",
+    "prompt": "Give the gauge needle an overshoot: about 10% past the target, then back.",
+    "spec": [
+      "One pass per 4.7 s. Semicircular gauge (radius 128, stroke 26). Target is 0.7 of the sweep (126° from the left end).",
+      "Starts at 0.25 s: value = 0.7 × (1 − e^(−4.6t)·cos(10.5t)). About 0.3 s later it is roughly 25% past the target, then it oscillates and settles on the target.",
+      "The part beyond the target is drawn in coral. A yellow tick marks the target.",
+      "The filled arc is a blue→mint gradient; the needle is white, width 9.",
+      "Return: from 3.7 s, value = 0.7 × e^(−7.5t)·cos(8.5t) back to 0 (dipping slightly below 0 before it stops)."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "overshoot motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "011",
+    "slug": "squash-stretch-motion-prompt",
+    "name": "Squash & stretch",
+    "pack": "motion",
+    "category": "motion-polish",
+    "prompt": "Add squash and stretch when the ball lands; keep the squash subtle.",
+    "spec": [
+      "A round character, radius 37. One bounce per 1.175 s (four per 4.7 s), a 92 px parabola. It drifts ±150 px sideways on a sine wave over the cycle.",
+      "On the ground (first and last 10% of each bounce): vertical scale goes between 0.52 (moment of impact) and 1.28 (moment of leaving) on a quadratic curve.",
+      "In the air: vertical scale = 1 + 0.28 × s^3, where s is the time offset from the apex (0 at the apex, 1 at take-off and touchdown), so it is stretched where it moves fast.",
+      "Horizontal scale is always 1 ÷ vertical (volume is preserved). The transform is anchored at the feet.",
+      "The shadow gets smaller and thinner with height. Short yellow lines flick out left and right at each landing (for about 18% of a bounce)."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "squash & stretch motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "012",
+    "slug": "shape-morph-motion-prompt",
+    "name": "Shape morph",
+    "pack": "motion",
+    "category": "motion-polish",
+    "prompt": "Morph the circle into a star in 0.8 s, changing the color from blue to yellow on the way.",
+    "spec": [
+      "Four shapes, 1.175 s each: circle → square with rounded-off corners → star → heart → back to circle. Base radius 64.",
+      "Each segment holds first, then morphs to the next shape between 0.62 s and 0.04 s before its end (0.58 s).",
+      "Every outline is stored as 240 points; points with the same index are linearly interpolated. Progress uses backOut (s = 1.6), so it overshoots slightly.",
+      "Colour: blue → coral → yellow → mint, blended with quadratic ease-in-out.",
+      "During the morph the scale swells by 1 + 0.07 × sin(π × progress).",
+      "Four dots below; the dot for the current shape is larger and coloured."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "shape morph motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "013",
+    "slug": "liquid-motion-motion-prompt",
+    "name": "Liquid motion",
+    "pack": "motion",
+    "category": "motion-polish",
+    "prompt": "Make the logo entrance a liquid motion: drops gather and form the shape.",
+    "spec": [
+      "Lead circle (radius 44): moves 300 px right at 0.35–1.45 s with cubic-bezier(.7, 0, .2, 1), rising 34 px on a sine arc while moving; returns the same way at 2.7–3.8 s.",
+      "Seven circles follow the same path, each 0.065 s later, radius tapering 44→15, wobbling ±6 px vertically.",
+      "Even while it rests, three small circles (radius 15, 13, 11) move in and out between 34 and 64 px from it, twice per cycle.",
+      "Merged look: draw the circles in white → blur 9 px → threshold the alpha (soft only between 112 and 144) → fill what remains with colour.",
+      "Fill is a diagonal gradient mint → blue → violet (#7C5CFF), with a white elliptical highlight on the lead circle."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "liquid motion motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "014",
+    "slug": "motion-trail-motion-prompt",
+    "name": "Motion trail",
+    "pack": "motion",
+    "category": "motion-polish",
+    "prompt": "Add a motion trail to the flying circle: five copies that fade out behind it.",
+    "spec": [
+      "A ball (coral, radius 25, white centre radius 11) traces a figure eight once per 4.7 s: x = 196·sin(a), y = 62·sin(2a), with a advancing at constant speed.",
+      "15 copies, each placed 0.105 rad (about 0.079 s) further back along the path.",
+      "Copy radius goes 22→6 and opacity is 0.9 × (1 − i/15) + 0.05, so older copies are smaller and fainter.",
+      "Copy colour runs coral → yellow → blue from newest to oldest.",
+      "Draw the oldest copy first and the ball itself last."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "motion trail motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "015",
+    "slug": "particles-motion-prompt",
+    "name": "Particles",
+    "pack": "motion",
+    "category": "motion-polish",
+    "prompt": "At the moment of success, shoot particles up from the bottom: four colors, all fallen within 1.5 s.",
+    "spec": [
+      "84 particles, emitted from the bottom centre (horizontal centre, 20 px above the bottom edge).",
+      "Initial velocity: ±190 px/s horizontally, 250–400 px/s upward. Gravity 470 px/s² (parabolic paths).",
+      "Each particle repeats with a period of 2.35 s or about 1.57 s, with a random start offset (fixed seed, so every run looks the same).",
+      "Lifetime up to 1.5 s: fade in over the first 0.06 s, fade out over the last 30%. Scale 1.15→0.7.",
+      "Shapes are circles, squares and triangles (size 5–11 px) in blue, coral, yellow and mint, spinning at up to ±4.5 rad/s."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "particles motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "016",
+    "slug": "parallax-motion-prompt",
+    "name": "Parallax",
+    "pack": "motion",
+    "category": "motion-polish",
+    "prompt": "Split this landscape into three layers and scroll them with parallax, nearer layers faster.",
+    "spec": [
+      "Camera pan: ±108 px on a sine wave, one round trip per 4.7 s.",
+      "Each layer is offset by pan × factor in the opposite direction. Factors from back to front: stars 0.05, moon 0.1, far ridge 0.28, middle ridge 0.6, front hill and trees 1.25, nearest dark shapes 2.1.",
+      "Far layers use darker colours close to the background, nearer layers brighter ones; the nearest layer is a large dark silhouette along the bottom.",
+      "Every layer is drawn at least 200 px beyond both sides of the frame so its ends never show."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "parallax motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "017",
+    "slug": "mask-transition-motion-prompt",
+    "name": "Mask transition",
+    "pack": "motion",
+    "category": "transitions-highlights",
+    "prompt": "Go to the next scene with a mask transition: a circle grows from the center in 0.7 s.",
+    "spec": [
+      "Day scene → night scene → day scene, 2.35 s each. The change runs at 0.45–1.6 s of each half (1.15 s), cubic ease-in-out.",
+      "The next scene is drawn on top of the current one, clipped to a shape; the shape grows until it covers the frame.",
+      "Day→night: a circle from the sun's centre (112, 104), radius 0→470.",
+      "Night→day: a five-point star from the moon's centre (427, 104), outer radius 0→1150, rotating 1.2 rad (about 69°) as it grows.",
+      "While it grows, the edge of the shape has a white outline (width 7)."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "mask transition motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "018",
+    "slug": "shape-transition-motion-prompt",
+    "name": "Shape transition",
+    "pack": "motion",
+    "category": "transitions-highlights",
+    "prompt": "Change scenes with a shape transition: four diagonal color bands sweep in from the left.",
+    "spec": [
+      "Day → night → day, 2.35 s each. Four horizontal bands (height 52; blue, coral, yellow, mint) whose ends are slanted by 80 px.",
+      "Cover: 0.38–1.0 s. Each band's leading edge travels from one side of the frame to the other. Bands are delayed by 14% of the phase each, and each uses cubic ease-in-out over 58% of the phase.",
+      "At 1.0 s, when everything is covered, the scene underneath is swapped for the next one.",
+      "Uncover: 1.12–1.75 s. Each band's trailing edge follows with the same delays and curve, exposing the next scene.",
+      "Direction: left to right for day→night, mirrored for night→day."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "shape transition motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "019",
+    "slug": "liquid-transition-motion-prompt",
+    "name": "Liquid transition",
+    "pack": "motion",
+    "category": "transitions-highlights",
+    "prompt": "Use a liquid transition here: blue ink drips down from the top and fills the frame.",
+    "spec": [
+      "Day → night → day, 2.35 s each. Two liquid layers, both moving top to bottom with quadratic ease-in-out.",
+      "Layer 1 (flat colour: blue for day→night, coral for night→day): 0.35–1.5 s. Layer 2 (the next scene itself, clipped to the liquid shape): 0.7–1.8 s.",
+      "The liquid front moves from y = −110 to 130 px below the bottom edge. Its edge waves with two sine waves (amplitudes 13 px and 8 px), strongest midway.",
+      "Seven drips (30–54 px wide, round tips) hang from the front; length = base 30–110 px × (0.25 + 0.9 × wave strength), greatest midway.",
+      "Merged look: draw the shape in white → blur 7 px → threshold the alpha → fill with the colour (or the next scene)."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "liquid transition motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "020",
+    "slug": "zoom-through-motion-prompt",
+    "name": "Zoom through",
+    "pack": "motion",
+    "category": "transitions-highlights",
+    "prompt": "Zoom through the hole of the \"O\" in the logo into the next scene, 0.6 s, accelerating.",
+    "spec": [
+      "Scene X (ZOOM on yellow) → scene Y (GO! on blue) → scene X, 2.35 s each.",
+      "The current scene is scaled around the centre of an O's hole (radius 24.5). Maximum scale is 1.08× the value at which the hole covers the whole frame (about 14×).",
+      "Scale = maxScale^p (exponential zoom, which reads as constant speed).",
+      "p = 0.8 × cubic ease-in (0.25–1.2 s) + 0.2 × cubic ease-out (1.2–1.65 s): accelerate in, slow down at the end.",
+      "Inside the hole the next scene is placed at 1/maxScale. When the zoom ends it is exactly at full size, and the view switches to the next scene."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "zoom through motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "021",
+    "slug": "flip-motion-prompt",
+    "name": "Flip",
+    "pack": "motion",
+    "category": "transitions-highlights",
+    "prompt": "Flip the pricing card to show the details on its back, in 0.5 s.",
+    "spec": [
+      "A card (300 × 156, radius 22). Front (blue, Q) ⇄ back (yellow, A), 2.35 s each.",
+      "Rotates 180° at 0.45–1.5 s (1.05 s) with backOut (s = 1.5), going slightly past 180° and coming back.",
+      "Card width = original width × |cos θ|. The face artwork is swapped as it passes 90°.",
+      "Perspective: the card is drawn in thin vertical slices whose height varies by up to ±20% × sin θ from one side to the other (far side shorter, near side taller).",
+      "During the turn it scales up 8% and lifts 6 px on a sine curve; a dark overlay with opacity 0.34 × |sin θ| shades the face. An elliptical shadow sits on the floor."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "flip motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "022",
+    "slug": "light-sweep-motion-prompt",
+    "name": "Light sweep",
+    "pack": "motion",
+    "category": "transitions-highlights",
+    "prompt": "After the logo settles, add one light sweep from top-left to bottom-right, subtle.",
+    "spec": [
+      "One sweep per 2.35 s. The light is drawn only inside a clip of the badge (400 × 112, radius 28, blue gradient).",
+      "Light band: a 116 px wide white gradient (opacity 0.72 in the middle, 0 at the edges) plus a thin 12 px band (opacity 0.5) 78 px away, rotated 0.42 rad (about 24°).",
+      "It moves from 130 px left of the badge to 130 px right of it (660 px) at 0.45–1.5 s, quadratic ease-in-out.",
+      "Sparkle: a four-point star at the top-right corner at 1.38–1.98 s; size 30 × sin(πq) × (1 + 0.2(1 − q)), rotating 0.9 rad.",
+      "The badge itself does not move."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "light sweep motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "023",
+    "slug": "glitch-motion-prompt",
+    "name": "Glitch",
+    "pack": "motion",
+    "category": "transitions-highlights",
+    "prompt": "Add a brief glitch to the title: 0.3 s, a mild color split, no flashing.",
+    "spec": [
+      "White bold text (104 px). It glitches twice per 4.7 s: 0.55–1.25 s (5 steps) and 2.9–3.74 s (6 steps); otherwise it is still.",
+      "Each step lasts 0.14 s and shows one fixed disturbance (stepped, not smoothly animated).",
+      "Colour split: a coral copy shifted 7–16 px left and 2 px down, a cyan (#22D3EE) copy shifted the same amount right and 2 px up, with the white text on top.",
+      "Slice shift: 2–4 horizontal strips (10–35 px tall, y 40–150) are displaced 18–64 px to the left or right.",
+      "Three small colour bars (coral, cyan, yellow; 30–120 wide × 5–12 tall) at random positions.",
+      "Background brightness never changes (no full-frame flashing). The random values use a fixed seed."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "glitch motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "024",
+    "slug": "impact-shake-motion-prompt",
+    "name": "Impact shake",
+    "pack": "motion",
+    "category": "transitions-highlights",
+    "prompt": "Add an impact shake when the headline lands; it should settle within 0.4 s.",
+    "spec": [
+      "One drop per 2.35 s (a yellow slab first, then a coral one). The slab is 250 × 100, radius 18.",
+      "Fall: 0.3–0.62 s from above the frame to the floor, cubic ease-in (accelerating). While falling it is stretched 1.12× vertically.",
+      "Lands at 0.62 s. The whole frame shakes for 1.1 s: x 15 px × e^(−5t) × sin(2π·5t), y 11 px × e^(−5t) × cos(2π·6.5t), rotation 0.02 rad × e^(−5t) × sin(2π·5t + 0.6).",
+      "For 0.3 s after landing the slab squashes vertically by up to 22% and recovers (it widens by the same amount; anchored at its base).",
+      "Four background blocks hop up to 24 px, 0.03–0.06 s late, over 0.5 s. Six white lines and six dust puffs spread from the floor and fade within 0.55 s.",
+      "Exit: the slab moves 300 px up at 1.85–2.2 s (backIn, s = 1.6)."
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "impact shake motion graphics prompt",
+    "publishStatus": "published"
+  },
+  {
+    "id": "025",
+    "slug": "pan-motion-prompt",
+    "name": "Pan",
+    "pack": "camera",
+    "category": "camera-movement",
+    "prompt": "Slow pan from left to right across the skyline, camera fixed in place, over 5 seconds.",
+    "spec": [
+      "Camera: position fixed (height 1.5 m); yaw only, -0.32 rad → +0.32 rad (-18° → +18°, about 37° in total)",
+      "Timing: rotate from 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+      "Subject: a person (about 1.8 m tall) stands still 8 m ahead and slides right-to-left in frame",
+      "No parallax: mountains, buildings, trees and the person all shift by the same angle (focal length 330 px on a 539×208 card)",
+      "Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)",
+      "Top-right readout shows the angle in whole degrees (-18° → +18°)"
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "pan motion graphics prompt",
+    "publishStatus": "draft"
+  },
+  {
+    "id": "026",
+    "slug": "tilt-motion-prompt",
+    "name": "Tilt",
+    "pack": "camera",
+    "category": "camera-movement",
+    "prompt": "Slow tilt up from the person's feet to the top of the tower.",
+    "spec": [
+      "Camera: position fixed (height 1.4 m); pitch only, -0.06 rad → +0.36 rad (-3° → +21°, about 24° in total)",
+      "Timing: 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+      "Subject: a person stands still 7 m ahead; a 9.5 m tower (antenna tip at 11.8 m) stands 26 m away behind",
+      "On screen everything slides downward: the person leaves at the bottom while the tower top and its antenna enter",
+      "Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)",
+      "Top-right readout shows the angle in whole degrees (-3° → +21°)"
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "tilt motion graphics prompt",
+    "publishStatus": "draft"
+  },
+  {
+    "id": "027",
+    "slug": "dolly-in-motion-prompt",
+    "name": "Dolly in",
+    "pack": "camera",
+    "category": "camera-movement",
+    "prompt": "Slow dolly in toward her face; move the camera, do not zoom.",
+    "spec": [
+      "Camera: moves forward (in depth) 0 m → 5.8 m; height 1.5 m, direction and focal length (330 px, shown as 24mm) fixed",
+      "Timing: 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+      "Subject: a person stands still 8 m ahead; distance goes 8 m → 2.2 m, so they appear about 3.6× larger",
+      "Parallax: a foreground post (1.5 m left, 3.6 m deep) and a rock (1.6 m right, 4.8 m deep) pass out of frame; mountains 120 m+ away stay almost the same size",
+      "Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)",
+      "The top-right readout stays at 24mm (the difference from 04 Zoom in)"
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "dolly in motion graphics prompt",
+    "publishStatus": "draft"
+  },
+  {
+    "id": "028",
+    "slug": "zoom-in-motion-prompt",
+    "name": "Zoom in",
+    "pack": "camera",
+    "category": "camera-movement",
+    "prompt": "The camera stays still; zoom in on the person at the window over 3 seconds.",
+    "spec": [
+      "Camera: position and direction fixed (height 1.5 m); only the focal length changes, 330 px → 1200 px (shown as 24mm → 87mm, about 3.6×)",
+      "Exponential interpolation: f = 330 × (8/2.2)^p, where p is a cubic ease-in-out from 0.5 s to 3.4 s (2.9 s)",
+      "Subject: a person stands still 8 m ahead; the final size matches 03 Dolly in (about 3.6×)",
+      "No parallax: the foreground post and rock, the person, buildings and mountains all scale by the same ratio (overlaps do not change)",
+      "Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)",
+      "Top-right readout shows the focal length in mm (24mm → 87mm)"
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "zoom in motion graphics prompt",
+    "publishStatus": "draft"
+  },
+  {
+    "id": "029",
+    "slug": "tracking-shot-motion-prompt",
+    "name": "Tracking shot",
+    "pack": "camera",
+    "category": "camera-movement",
+    "prompt": "Tracking shot from the side, moving along with the walking person at the same speed.",
+    "spec": [
+      "Camera: moves right at a constant 1.7 m/s (x = -4.0 m → +4.0 m in 4.7 s); height 1.3 m, facing straight ahead; no easing",
+      "Subject: a person walks at the same x as the camera (7.5 m away) and stays in the centre of frame; legs and arms swing by sin(u×7)×0.42 rad",
+      "Parallax: posts every 1.6 m at 4 m depth sweep left fastest, then trees, then buildings (48 m away); mountains hardly move",
+      "Top-right readout shows \"→ 1.7m/s\"",
+      "Repeat: jumps back to the start every 4.7 s (posts and ground grid line up at the seam; background buildings and trees jump)"
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "tracking shot motion graphics prompt",
+    "publishStatus": "draft"
+  },
+  {
+    "id": "030",
+    "slug": "orbit-arc-shot-motion-prompt",
+    "name": "Orbit (Arc shot)",
+    "pack": "camera",
+    "category": "camera-movement",
+    "prompt": "Half orbit around the standing person, keeping them in the center of the frame.",
+    "spec": [
+      "Camera: travels on a circle of radius 6 m centred on the person (9 m ahead), from -0.95 rad → +0.95 rad (-54° → +54°, about 109° in total)",
+      "Direction: always faces the centre (yaw = -angle); height 1.7 m, pitch fixed at -0.07 rad (about 4° down)",
+      "Timing: 0.5 s to 3.6 s (3.1 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+      "Subject: the person does not move; a white dot on the face shifts sideways with the angle; a dashed circle of radius 1.3 m marks the ground",
+      "Background: 12 trees evenly spaced on a 10 m radius cross behind the person as the camera moves round",
+      "Return: hold 3.6–4.2 s, then cross-fade back over the last 0.5 s; top-right readout shows the angle (-54° → +54°)"
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "orbit (arc shot) motion graphics prompt",
+    "publishStatus": "draft"
+  },
+  {
+    "id": "031",
+    "slug": "crane-up-motion-prompt",
+    "name": "Crane up",
+    "pack": "camera",
+    "category": "camera-movement",
+    "prompt": "Crane up from eye level until the whole town comes into view.",
+    "spec": [
+      "Camera: rises from 1.4 m to 9 m while moving forward 0 m → 1.5 m",
+      "Direction: tilts down to keep the person (8 m ahead) in frame; pitch = -0.86 × atan2(height - 1.0, 8 - forward), about -2.5° → -44°",
+      "Timing: 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+      "Subject: the person does not move; they get smaller as the camera rises, the ground grid fills the frame and the horizon leaves at the top",
+      "Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)",
+      "Top-right readout shows the height (↑ 1.4m → ↑ 9.0m)"
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "crane up motion graphics prompt",
+    "publishStatus": "draft"
+  },
+  {
+    "id": "032",
+    "slug": "dolly-zoom-vertigo-motion-prompt",
+    "name": "Dolly zoom (Vertigo)",
+    "pack": "camera",
+    "category": "camera-movement",
+    "prompt": "Dolly zoom on his face at the moment he realizes: he stays the same size while the background stretches away.",
+    "spec": [
+      "Camera: distance d to the person (8 m ahead) widens from 3.2 m → 8 m (a 4.8 m pull-back); height 1.3 m",
+      "Focal length: f = 330 × d/8 px, i.e. 132 px → 330 px (shown as 10mm → 24mm), keeping distance ÷ focal length constant",
+      "Timing: 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+      "Subject: the person does not move and keeps the same height in frame; blue dashed lines 160 px wide at head (1.8 m) and feet show the size is constant",
+      "Background: buildings (48 m away) grow about 2.2× and mountains about 2.4×, closing in behind the person, while the ground in front of the person shrinks",
+      "Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)"
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "dolly zoom (vertigo) motion graphics prompt",
+    "publishStatus": "draft"
+  },
+  {
+    "id": "033",
+    "slug": "rack-focus-motion-prompt",
+    "name": "Rack focus",
+    "pack": "camera",
+    "category": "shooting-style-time",
+    "prompt": "Rack focus from the cup in the foreground to the person behind it, in 1 second.",
+    "spec": [
+      "Camera: position, direction and focal length all fixed (height 1.1 m); only the blur amounts change",
+      "Blur: the foreground flower (0.75 m left, 2 m away) goes 0 px → 7 px; the person and background (person 0.9 m right, 9 m away) go 6 px → 0 px; the ground grid uses 0.6× the background blur",
+      "Timing: 1.0 s to 2.6 s (1.6 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+      "Focus marker: blue corner brackets travel in a straight line from the flower to the person, half-width shrinking 46 px → 30 px",
+      "Subject: neither the flower nor the person moves",
+      "Return: hold 2.6–4.2 s, then cross-fade back over the last 0.5 s; top-right readout shows focus distance (◎ 2m → ◎ 9m)"
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "rack focus motion graphics prompt",
+    "publishStatus": "draft"
+  },
+  {
+    "id": "034",
+    "slug": "handheld-motion-prompt",
+    "name": "Handheld",
+    "pack": "camera",
+    "category": "shooting-style-time",
+    "prompt": "Handheld shot following behind the walking person, with only a slight shake.",
+    "spec": [
+      "Camera: position almost fixed; yaw, pitch, roll and height each get a sum of sine waves with different periods (T = 2π×u/4.7)",
+      "Yaw (rad) = 0.016·sin(3T) + 0.008·sin(7T+1) + 0.004·sin(13T+2), at most about ±1.6°",
+      "Pitch (rad) = 0.012·sin(4T+2) + 0.006·sin(9T+0.5) + 0.003·sin(17T+1.2), at most about ±1.2°",
+      "Roll (rad) = 0.02·sin(5T+1) + 0.008·sin(11T+3), at most about ±1.6°; height = 1.5 + 0.03·sin(6T) m",
+      "Subject: a person stands still 6.5 m ahead; the shake runs continuously with no easing or hold",
+      "All multipliers are integers, so it loops seamlessly every 4.7 s; top-right readout shows \"HANDHELD\""
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "handheld motion graphics prompt",
+    "publishStatus": "draft"
+  },
+  {
+    "id": "035",
+    "slug": "fpv-drone-shot-motion-prompt",
+    "name": "FPV drone shot",
+    "pack": "camera",
+    "category": "shooting-style-time",
+    "prompt": "FPV drone shot weaving between the trees and out over the river.",
+    "spec": [
+      "Camera: flies forward at a constant 14 m/s (shown as 50km/h) with no easing; pitch fixed at -0.05 rad",
+      "Weave (T = 2π×u/4.7, two swings per 4.7 s): sideways 0.6·sin(2T-0.4) m, height 1.4 + 0.5·sin(2T) m",
+      "Bank: roll 0.22·sin(2T+0.6) rad (about ±12.6°), yaw 0.05·sin(2T) rad (about ±2.9°)",
+      "No subject. Trees 4.2 m tall stand 3.6 m to each side, every 8 m, the two rows offset by 4 m, and rush toward the camera",
+      "Speed lines: 10 radial strokes about 32–76 px long (longer toward the sides) in translucent grey, flowing outward and recycling",
+      "No hold and no cross-fade reset (the tree rows shift phase when it restarts every 4.7 s)"
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "fpv drone shot motion graphics prompt",
+    "publishStatus": "draft"
+  },
+  {
+    "id": "036",
+    "slug": "dutch-angle-motion-prompt",
+    "name": "Dutch angle",
+    "pack": "camera",
+    "category": "shooting-style-time",
+    "prompt": "Use a Dutch angle of about 15 degrees for this uneasy scene.",
+    "spec": [
+      "Camera: position fixed (height 1.5 m); roll only, 0 → 0.36 rad (about 21°); the whole picture turns around the frame centre",
+      "Timing: 0.6 s to 2.2 s (1.6 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+      "Subject: a person stands still 7 m ahead; horizon, buildings and person all tilt by the same angle",
+      "Hold: stays tilted from 2.2 s to 4.2 s (time to read the tilted composition itself)",
+      "Return: cross-fade back to the level start over the last 0.5 s (one pass = 4.7 s)",
+      "Top-right readout shows the angle (∠ 0° → ∠ 21°)"
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "dutch angle motion graphics prompt",
+    "publishStatus": "draft"
+  },
+  {
+    "id": "037",
+    "slug": "slow-motion-motion-prompt",
+    "name": "Slow motion",
+    "pack": "camera",
+    "category": "shooting-style-time",
+    "prompt": "Show the moment of the splash in slow motion.",
+    "spec": [
+      "Camera: completely fixed (height 1.3 m); only the subject moves",
+      "Subject: a person 7 m away takes 3.8 s for one jump (0.5 s to 4.3 s); height = 4q(1-q)×1.1 m, a parabola peaking at 1.1 m, with q linear in time",
+      "Both arms are raised while airborne; the person stands still for 0.5 s before the jump and 0.4 s after landing",
+      "Leaves: 9 leaves fall from 3.4 m to the ground over 4.7 s while rotating, each offset by 1/9 of the cycle",
+      "Top-right readout shows \"120fps ×0.25\" (playback stretched 4×)",
+      "No hold and no cross-fade; loops seamlessly every 4.7 s"
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "slow motion motion graphics prompt",
+    "publishStatus": "draft"
+  },
+  {
+    "id": "038",
+    "slug": "speed-ramp-motion-prompt",
+    "name": "Speed ramp",
+    "pack": "camera",
+    "category": "shooting-style-time",
+    "prompt": "Speed ramp: normal speed, slowing at the top of the jump, then back to normal.",
+    "spec": [
+      "Camera: completely fixed (height 1.3 m); only the playback speed changes",
+      "Playback speed: 2.4× → 0.25×; the change takes 0.7 s (1.2 s to 1.9 s) with a quadratic ease-in-out (about cubic-bezier(0.45,0,0.55,1))",
+      "Subject: a person 8 m away runs from 6 m left toward the right; x = -6 + footage time × 2.0 m; they close in quickly during the fast section",
+      "Jump: a parabola while x is between -1.5 m and 2.5 m, peak 0.99 m, arms raised; take-off at about 0.94 s, most of the airtime plays in slow motion, landing at about 3.68 s",
+      "Graph: a 120×40 px speed curve at bottom left with a blue dot (radius 5 px) at the current time",
+      "Return: stops at 4.2 s, then cross-fades back over the last 0.5 s; top-right readout shows the rate (×2.4 → ×0.3)"
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "speed ramp motion graphics prompt",
+    "publishStatus": "draft"
+  },
+  {
+    "id": "039",
+    "slug": "time-lapse-motion-prompt",
+    "name": "Time-lapse",
+    "pack": "camera",
+    "category": "shooting-style-time",
+    "prompt": "Time-lapse of the city from dusk to night as the lights come on.",
+    "spec": [
+      "Camera: completely fixed (height 1.6 m, pitch +0.08 rad, about 5° up)",
+      "Timing: 12 hours pass in 3.7 s (0.4 s to 4.1 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+      "Sun: travels left to right along an arc, angle a = -1.25 rad → +1.25 rad; position (sin a×120, cos a×60 - 8) m at 170 m depth",
+      "Three clouds drift 140 m to the right in total, wrapping every 80 m; seven small figures each cross an 18 m width 6 times (odd and even ones in opposite directions)",
+      "Building shadows fall away from the sun and swing as it moves (translucent grey)",
+      "Return: cross-fade back to the start over the last 0.5 s; the top-right clock runs 06:00 → 18:00 in 10-minute steps"
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "time-lapse motion graphics prompt",
+    "publishStatus": "draft"
+  },
+  {
+    "id": "040",
+    "slug": "freeze-frame-motion-prompt",
+    "name": "Freeze frame",
+    "pack": "camera",
+    "category": "shooting-style-time",
+    "prompt": "Freeze frame at the moment she turns around; hold for 1 second and show her name.",
+    "spec": [
+      "Camera: completely fixed (height 1.3 m); what stops is the footage time",
+      "Freeze: stops at 1.6 s and resumes at 3.0 s (1.4 s); footage time runs normally for 0–1.6 s, stays at 1.6 s while frozen, then continues as u-1.4",
+      "Subject: the jump of a person 7 m away is a parabola over footage time 0.6–2.6 s, peak 1.1 m; the freeze lands exactly on the peak (50% through)",
+      "Nine falling leaves also stop during the freeze; they fall 1.5× as fast as in 13 Slow motion",
+      "Freeze markers: a 5 px blue border and a pause icon at bottom centre (two blue bars on a 68×40 px white rounded box), fading in and out over 0.12 s",
+      "Top-right readout shows \"FREEZE\" only while frozen; no cross-fade reset"
+    ],
+    "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
+    "targetKeyword": "freeze frame motion graphics prompt",
+    "publishStatus": "draft"
+  }
+]
