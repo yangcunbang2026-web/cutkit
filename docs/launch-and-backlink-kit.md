@@ -51,4 +51,4 @@
    - **验证有需求的新词**：把 `scripts/export-content.mjs` 里预留的 Cohort 2（10 个 `draft` 模板 + 16 个 `draft` 提示词）分批改为 `published`，运行 `npm run ship` 发版。
 3. **变现切换信号**：
    - 单日稳定自然点击 > 30–50：可申请 **Google AdSense**（工具页最稳）；
-   - 有用户高频下载 Starter Pack 或在社媒求更多模板：立刻上线 **$19–$29 买断版 Pro 模板包**（用 Creem / LemonSqueezy / Paddle 收款）。
+   - 有用户高频下载 Starter Pack 或在社媒求更多模板：立刻上线 **$19–$29 买断版 Pro 模板包**（首选 **Creem** 直提支付宝，备选 **Paddle**；勿用即将关停的 Lemon Squeezy）。详见 [china-payout-guide.md](china-payout-guide.md)。

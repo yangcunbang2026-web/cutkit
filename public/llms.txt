@@ -1,0 +1,26 @@
+# CutKit — AI Video Automation Motion Library & Bilingual SRT Tools
+
+> Interactive Remotion motion graphics templates, MIT-licensed motion prompts, automated video editing workflows, and zero-upload bilingual EN/ZH SRT browser tools.
+
+Main site (English): https://cutkit-motion.pages.dev/
+Main site (Chinese): https://cutkit-motion.pages.dev/zh/
+Source repository: https://github.com/yangcunbang2026-web/cutkit
+Free Starter Pack ZIP (14 original TSX templates): https://cutkit-motion.pages.dev/downloads/cutkit-starter-templates.zip
+
+## Core Libraries
+- [Remotion Motion Templates](https://cutkit-motion.pages.dev/templates/): 14 original, zero-asset React/Remotion components with live `@remotion/player` preview, 16:9 / 9:16 toggle, theme presets, editable copy, TSX code, and AI agent prompts.
+- [中文模板库导览](https://cutkit-motion.pages.dev/zh/templates/)
+- [Motion Graphics Prompt Directory](https://cutkit-motion.pages.dev/prompts/): 24 curated MIT-licensed motion specs (Copyright © 2026 Shohei Ohtaki, `motion-prompt`) with timing and curve parameters.
+
+## Free Browser Tools (100% Client-Side, Zero Upload)
+- [Bilingual EN/ZH SRT Merger & Alignment Tool](https://cutkit-motion.pages.dev/tools/bilingual-srt-tool/): Align English and Chinese SRT files by timestamp or index, swap top/bottom order, and export bilingual SRT, WebVTT, Markdown tables, or Remotion JSON.
+- [中英双语字幕合并工具](https://cutkit-motion.pages.dev/zh/tools/bilingual-srt-tool/)
+- [SRT Pace Checker & WebVTT Converter](https://cutkit-motion.pages.dev/tools/srt-pace-checker/): Measure CPS/WPM reading speed, shift timestamps (ms), extract plain scripts, export WebVTT, and export Remotion frame JSON.
+- [Remotion Frame & Easing Calculator](https://cutkit-motion.pages.dev/tools/remotion-timing-calculator/): Convert seconds, ms, and timecodes into exact frames at 24/25/30/60fps and generate `interpolate()` / `spring()` code.
+
+## Automated Editing Workflows
+- [Audio-First AI Video Editing Pipeline](https://cutkit-motion.pages.dev/workflows/audio-first-remotion-pipeline/)
+- [Semantic Sentence-to-Motion Grammar](https://cutkit-motion.pages.dev/workflows/sentence-to-motion-mapping/)
+- [Coding-Agent Video Automation (Claude Code / Codex + Remotion)](https://cutkit-motion.pages.dev/workflows/claude-code-codex-remotion-automation/)
+- [Zero-Cut Screen Recording & Focus Zoom Playbook](https://cutkit-motion.pages.dev/workflows/screen-recording-focus-handoffs/)
+- [Pre-Render Motion QA & Readability Gate](https://cutkit-motion.pages.dev/workflows/pre-render-motion-qa-audit/)

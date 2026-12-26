@@ -59,4 +59,4 @@ npx vercel --prod
 1. Submit `https://<your-domain>/sitemap.xml` in **Google Search Console**.
 2. Wait 2–4 weeks; inspect which pages get impressions for long-tail queries.
 3. Double down on winning clusters: expand Cohort 2 templates (`H04, H06, H10–H17`), add more SRT utilities (`SRT to VTT`, `SRT merger`, `SRT delay shifter`), and record 15-second Demo Shorts linking back to component pages.
-4. Monetization path: AdSense on free SRT/calculator tools + optional Pro Template Pack ($29–$49 one-time via Creem / LemonSqueezy / Stripe) once organic impressions validate demand.
+4. Monetization path: AdSense (China mainland personal bank wire supported — e.g. CMB Class I card) + optional Pro Template Pack ($19–$29 one-time via **Creem** [Alipay payout] or **Paddle**; avoid Lemon Squeezy which sunsets March 2027). See [china-payout-guide.md](china-payout-guide.md).

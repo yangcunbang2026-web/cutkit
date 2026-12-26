@@ -49,9 +49,34 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/tools/remotion-timing-calculator" className="hover:text-white transition">
+                <Link href="/tools/remotion-timing-calculator/" className="hover:text-white transition">
                   Remotion Timing Calc
                 </Link>
+              </li>
+              <li>
+                <Link href="/tools/bilingual-srt-tool/" className="hover:text-white transition">
+                  Bilingual SRT Tool
+                </Link>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/yangcunbang2026-web/cutkit"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition"
+                >
+                  GitHub Repo / Star
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/yangcunbang2026-web/cutkit/issues/new"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition"
+                >
+                  Request a Template
+                </a>
               </li>
             </ul>
           </div>
