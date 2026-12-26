@@ -4,7 +4,7 @@ import workflowsRaw from '@/data/workflows.generated.json';
 import metaRaw from '@/data/meta.generated.json';
 
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, '') || 'https://cutkit.vercel.app';
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, '') || 'https://cutkit-motion.pages.dev';
 export const SITE_NAME = 'CutKit';
 
 export interface EditableField {
