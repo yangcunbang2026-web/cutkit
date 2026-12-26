@@ -13,7 +13,7 @@ export function Footer() {
               for audio-first AI video editing automation.
             </p>
             <p className="mt-3 text-xs text-zinc-500">
-              Cohort 1 live: {catalogMeta.publishedTemplateCount} original templates ·{' '}
+              Open-source library live: {catalogMeta.publishedTemplateCount} original templates ·{' '}
               {catalogMeta.publishedPromptCount} MIT motion prompts · {catalogMeta.workflowCount}{' '}
               automated editing playbooks.
             </p>

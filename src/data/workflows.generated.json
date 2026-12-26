@@ -188,5 +188,109 @@
       "wipe-curtain-transition",
       "split-reveal-transition"
     ]
+  },
+  {
+    "slug": "talking-head-audio-mix-and-sfx",
+    "title": "Audio Mixing & SFX Rhythm Guide for Talking-Head Videos",
+    "eyebrow": "Audio Craft",
+    "targetKeyword": "youtube talking head audio mixing bgm db",
+    "readingTime": "5 min guide",
+    "difficulty": "Beginner",
+    "summary": "Bad sound ruins great motion. Keep voice crisp in front, leave a 12–14 dB gap to background music so rhythmic drums stay alive, and lead every transition with subtle real SFX.",
+    "seoDescription": "Practical audio mixing guide for automated AI talking-head videos: target voice-to-BGM dB gaps, sidechain caution, and transition SFX timing.",
+    "steps": [
+      {
+        "title": "1. Normalize Voiceover First (-14 to -16 LUFS)",
+        "action": "Clean room noise and trim dead silence before layering music so automated subtitle cues stay locked to final speech pacing.",
+        "output": "Consistent voice track ready for mixing"
+      },
+      {
+        "title": "2. Keep a 12–14 dB Voice-to-BGM Gap",
+        "action": "Avoid aggressive sidechain ducking that crushes drum transients to zero. Leave music gently audible beneath speech for energy while keeping every word effortless to hear.",
+        "output": "Groovy, broadcast-clear voice + BGM balance"
+      },
+      {
+        "title": "3. Lead Visual Cuts with Subtle 48kHz SFX",
+        "action": "Trigger soft whoosh, click, or pop samples 2–4 frames ahead of key transitions and card entries—always quieter than speech peaks.",
+        "output": "Tactile rhythm without ear fatigue"
+      }
+    ],
+    "sampleConfig": "{\n  \"audioTargets\": {\n    \"voiceLufs\": -14,\n    \"bgmGapBelowVoiceDb\": [12, 14],\n    \"sfxSampleRateHz\": 48000,\n    \"sfxLeadFramesAt30fps\": 3\n  }\n}",
+    "relatedTemplates": [
+      "zoom-push-transition",
+      "karaoke-word-caption",
+      "glitch-snap-transition"
+    ]
+  },
+  {
+    "slug": "programmatic-srt-to-video-architecture",
+    "title": "Programmatic SRT-to-Video Architecture (Free Tools + Remotion)",
+    "eyebrow": "System Design",
+    "targetKeyword": "srt to video automation react remotion",
+    "readingTime": "6 min guide",
+    "difficulty": "Intermediate",
+    "summary": "Connect zero-upload browser SRT utilities directly to typed Remotion templates so scripts turn into frame-accurate bilingual videos with zero manual timeline dragging.",
+    "seoDescription": "Step-by-step architecture for converting SRT subtitle files into frame-accurate bilingual React/Remotion videos automatically.",
+    "steps": [
+      {
+        "title": "1. Validate Pace & Fix Sync in Browser First",
+        "action": "Run raw English or Chinese SRT files through the free SRT Pace Checker to catch rushed cues (>20 CPS English) and apply millisecond offsets before rendering.",
+        "output": "Cleaned SRT + Remotion timing JSON"
+      },
+      {
+        "title": "2. Align Bilingual Tracks (EN / ZH)",
+        "action": "Use the Bilingual SRT Merger to generate dual-language cues with `fromFrame` and `durationInFrames` synced to your target FPS (24/25/30/60).",
+        "output": "bilingual-cues.json"
+      },
+      {
+        "title": "3. Map Cues to Open-Source Templates",
+        "action": "Feed each cue block to a CutKit template component (`Sub01`–`Sub06` for captions, `H01`–`H18` for scene handoffs) and preview Scene 01 before batch rendering.",
+        "output": "Repeatable, brand-safe video pipeline"
+      }
+    ],
+    "sampleConfig": "// Direct output from /tools/bilingual-srt-tool/\n{\n  \"fps\": 30,\n  \"cues\": [\n    {\n      \"id\": \"cue-01\",\n      \"fromFrame\": 6,\n      \"durationInFrames\": 66,\n      \"en\": \"Stop cutting every frame manually.\",\n      \"zh\": \"别再一帧一帧手动剪辑了。\"\n    }\n  ]\n}",
+    "relatedTemplates": [
+      "pop-highlight-caption",
+      "karaoke-word-caption",
+      "window-dock-handoff"
+    ]
+  },
+  {
+    "slug": "open-source-video-seo-flywheel",
+    "title": "How to Grow an Open-Source Video Tool Site with Organic SEO",
+    "eyebrow": "Growth Playbook",
+    "targetKeyword": "open source developer tool seo traffic strategy",
+    "readingTime": "5 min guide",
+    "difficulty": "Beginner",
+    "summary": "Turn every open-source Remotion template and browser utility into a compounding traffic flywheel across Google Search, GitHub, YouTube Shorts, and AI answer engines.",
+    "seoDescription": "A practical growth framework for open-source creator tool sites: interactive pages, zero-upload utilities, llms.txt GEO, GitHub backlinks, and ad-friendly monetization.",
+    "steps": [
+      {
+        "title": "1. Keep Core Templates & Tools 100% Free & Open",
+        "action": "Zero paywalls maximize shares, GitHub Stars, bookmarks, and natural backlinks—making every utility page stronger in Google Search.",
+        "output": "Higher CTR, dwell time, and domain authority"
+      },
+      {
+        "title": "2. Pair Live Playgrounds with Short Demo Clips",
+        "action": "Render 10–15 second preview clips directly from your templates for YouTube Shorts, X, and Reddit communities, linking back to the matching interactive page.",
+        "output": "Brand searches + referral traffic + backlinks"
+      },
+      {
+        "title": "3. Add llms.txt & Structured Data for AI Search",
+        "action": "Maintain clean `sitemap.xml`, `hreflang`, JSON-LD (`SoftwareSourceCode`, `HowTo`, `WebApplication`), and `/llms.txt` so AI engines cite your templates directly.",
+        "output": "Dual Google SEO + AI Overview visibility"
+      },
+      {
+        "title": "4. Monetize Without Locking Users Out",
+        "action": "Pair display ads (AdSense) on high-volume tool pages with non-intrusive developer affiliate links, GitHub Sponsors, and optional custom pipeline consulting.",
+        "output": "Sustainable open-source revenue"
+      }
+    ],
+    "sampleConfig": "# Organic loop checklist\n1. Ship interactive template / free browser tool\n2. Publish matching GitHub README link + demo Short\n3. Monitor Google Search Console impressions (14–28 days)\n4. Expand winning clusters & monetize via Ads / Sponsors",
+    "relatedTemplates": [
+      "folder-open-transition",
+      "highlight-expand-transition",
+      "stack-peel-transition"
+    ]
   }
 ]

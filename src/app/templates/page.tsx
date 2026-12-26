@@ -29,7 +29,7 @@ export default function TemplatesPage() {
           download
           className="inline-flex shrink-0 items-center justify-center rounded-xl border border-emerald-500/40 bg-emerald-500/15 px-4 py-2.5 text-sm font-semibold text-emerald-200 transition hover:bg-emerald-500/25"
         >
-          Download Starter Pack (.zip)
+          Download All {catalogMeta.publishedTemplateCount} Open-Source Templates (.zip)
         </a>
       </div>
 

@@ -456,7 +456,7 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "pan motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   },
   {
     "id": "026",
@@ -475,7 +475,7 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "tilt motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   },
   {
     "id": "027",
@@ -494,7 +494,7 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "dolly in motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   },
   {
     "id": "028",
@@ -513,7 +513,7 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "zoom in motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   },
   {
     "id": "029",
@@ -531,7 +531,7 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "tracking shot motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   },
   {
     "id": "030",
@@ -550,7 +550,7 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "orbit (arc shot) motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   },
   {
     "id": "031",
@@ -569,7 +569,7 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "crane up motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   },
   {
     "id": "032",
@@ -588,7 +588,7 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "dolly zoom (vertigo) motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   },
   {
     "id": "033",
@@ -607,7 +607,7 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "rack focus motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   },
   {
     "id": "034",
@@ -626,7 +626,7 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "handheld motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   },
   {
     "id": "035",
@@ -645,7 +645,7 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "fpv drone shot motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   },
   {
     "id": "036",
@@ -664,7 +664,7 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "dutch angle motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   },
   {
     "id": "037",
@@ -683,7 +683,7 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "slow motion motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   },
   {
     "id": "038",
@@ -702,7 +702,7 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "speed ramp motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   },
   {
     "id": "039",
@@ -721,7 +721,7 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "time-lapse motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   },
   {
     "id": "040",
@@ -740,6 +740,6 @@
     ],
     "license": "MIT License (Copyright © 2026 Shohei Ohtaki)",
     "targetKeyword": "freeze frame motion graphics prompt",
-    "publishStatus": "draft"
+    "publishStatus": "published"
   }
 ]

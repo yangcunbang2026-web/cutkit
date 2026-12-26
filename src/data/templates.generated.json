@@ -682,29 +682,42 @@
     "category": "Transitions & Handoffs",
     "actionType": "Directional Push",
     "targetKeyword": "remotion slide transition",
-    "publishStatus": "draft",
+    "publishStatus": "published",
     "license": "Original / CutKit Public Release",
     "fps": 30,
     "durationInFrames": 90,
     "defaultStyle": "id1_yang",
     "defaultBg": "solid",
-    "summary": "Pushes Scene A out left while Scene B slides into center at matched momentum.",
-    "seoDescription": "Draft Cohort 2 Remotion slide swap transition component.",
+    "summary": "Pushes Scene A out left while Scene B slides into center at matched momentum so cuts feel like a single physical rail.",
+    "seoDescription": "Free open-source Remotion horizontal slide swap transition component with live @remotion/player preview, editable copy, and TypeScript code.",
     "useCases": [
-      "Side-by-side topic switches"
+      "Side-by-side topic switches",
+      "Moving across a horizontal storyboard or carousel",
+      "Before-and-after feature transitions"
     ],
-    "timingNotes": "Matched horizontal momentum.",
+    "timingNotes": "Both cards share matched horizontal easing so outgoing motion transfers momentum directly into the incoming card.",
     "defaultProps": {
-      "leftCard": "Draft A",
-      "rightCard": "Draft B"
+      "leftCard": "Manual Workflow · Slow Cuts",
+      "rightCard": "Automated Pipeline · Fast Ship"
     },
-    "editableFields": [],
+    "editableFields": [
+      {
+        "key": "leftCard",
+        "label": "Outgoing Card"
+      },
+      {
+        "key": "rightCard",
+        "label": "Incoming Card"
+      }
+    ],
     "relatedSlugs": [
-      "zoom-push-transition"
+      "zoom-push-transition",
+      "split-screen-dock",
+      "wipe-curtain-transition"
     ],
     "verifiedInLocalLibrary": true,
-    "codeSnippet": "import { Composition } from 'remotion';\nimport { H04SlideSwapTemplate } from './templates/H04SlideSwapTemplate';\n\nexport const DemoScene = () => (\n  <H04SlideSwapTemplate\n    styleId=\"id1_yang\"\n    bgId=\"solid\"\n    orientation=\"16:9\"\n      leftCard={\"Draft A\"}\n      rightCard={\"Draft B\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H04-SlideSwap\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
-    "agentPrompt": "Create a Remotion React component named `H04SlideSwapTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Pushes Scene A out left while Scene B slides into center at matched momentum.\nAction type: Directional Push\nTiming rule: Matched horizontal momentum.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
+    "codeSnippet": "import { Composition } from 'remotion';\nimport { H04SlideSwapTemplate } from './templates/H04SlideSwapTemplate';\n\nexport const DemoScene = () => (\n  <H04SlideSwapTemplate\n    styleId=\"id1_yang\"\n    bgId=\"solid\"\n    orientation=\"16:9\"\n      leftCard={\"Manual Workflow · Slow Cuts\"}\n      rightCard={\"Automated Pipeline · Fast Ship\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H04-SlideSwap\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
+    "agentPrompt": "Create a Remotion React component named `H04SlideSwapTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Pushes Scene A out left while Scene B slides into center at matched momentum so cuts feel like a single physical rail.\nAction type: Directional Push\nTiming rule: Both cards share matched horizontal easing so outgoing motion transfers momentum directly into the incoming card.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
   },
   {
     "sourceId": "H06-BlurReveal",
@@ -714,30 +727,47 @@
     "category": "Transitions & Handoffs",
     "actionType": "Rack Focus",
     "targetKeyword": "remotion blur reveal effect",
-    "publishStatus": "draft",
+    "publishStatus": "published",
     "license": "Original / CutKit Public Release",
     "fps": 30,
     "durationInFrames": 90,
     "defaultStyle": "id4_ip_gold",
     "defaultBg": "dark_grid",
-    "summary": "Softly blurs background copy while elevating a sharp foreground takeaway.",
-    "seoDescription": "Draft Cohort 2 Remotion blur reveal effect.",
+    "summary": "Softly blurs background details out of focus while lifting a razor-sharp takeaway quote and highlighted keyword to the foreground.",
+    "seoDescription": "Open-source Remotion rack-focus blur reveal effect with customizable background text, foreground takeaway, and live browser preview.",
     "useCases": [
-      "Callout overlays"
+      "Distilling dense context into one conclusion",
+      "Editorial callout overlays in explainer essays",
+      "Mid-section visual pacing reset"
     ],
-    "timingNotes": "Gradual backdrop blur.",
+    "timingNotes": "Background blur ramps cleanly while foreground text stays crisp and stationary once settled.",
     "defaultProps": {
-      "bgText": "Background Context",
-      "fgQuote": "Key Insight",
-      "highlight": "Insight"
+      "bgText": "Background Context & Supporting Details",
+      "fgQuote": "One Clear Insight Wins Attention",
+      "highlight": "One Clear Insight"
     },
-    "editableFields": [],
+    "editableFields": [
+      {
+        "key": "bgText",
+        "label": "Blurred Background Copy"
+      },
+      {
+        "key": "fgQuote",
+        "label": "Foreground Quote"
+      },
+      {
+        "key": "highlight",
+        "label": "Highlighted Phrase"
+      }
+    ],
     "relatedSlugs": [
-      "quote-gold-card"
+      "quote-gold-card",
+      "card-flip-3d-transition",
+      "cross-fade-zoom-transition"
     ],
     "verifiedInLocalLibrary": true,
-    "codeSnippet": "import { Composition } from 'remotion';\nimport { H06BlurRevealTemplate } from './templates/H06BlurRevealTemplate';\n\nexport const DemoScene = () => (\n  <H06BlurRevealTemplate\n    styleId=\"id4_ip_gold\"\n    bgId=\"dark_grid\"\n    orientation=\"16:9\"\n      bgText={\"Background Context\"}\n      fgQuote={\"Key Insight\"}\n      highlight={\"Insight\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H06-BlurReveal\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
-    "agentPrompt": "Create a Remotion React component named `H06BlurRevealTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Softly blurs background copy while elevating a sharp foreground takeaway.\nAction type: Rack Focus\nTiming rule: Gradual backdrop blur.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
+    "codeSnippet": "import { Composition } from 'remotion';\nimport { H06BlurRevealTemplate } from './templates/H06BlurRevealTemplate';\n\nexport const DemoScene = () => (\n  <H06BlurRevealTemplate\n    styleId=\"id4_ip_gold\"\n    bgId=\"dark_grid\"\n    orientation=\"16:9\"\n      bgText={\"Background Context & Supporting Details\"}\n      fgQuote={\"One Clear Insight Wins Attention\"}\n      highlight={\"One Clear Insight\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H06-BlurReveal\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
+    "agentPrompt": "Create a Remotion React component named `H06BlurRevealTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Softly blurs background details out of focus while lifting a razor-sharp takeaway quote and highlighted keyword to the foreground.\nAction type: Rack Focus\nTiming rule: Background blur ramps cleanly while foreground text stays crisp and stationary once settled.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
   },
   {
     "sourceId": "H10-WindowDock",
@@ -747,30 +777,47 @@
     "category": "Transitions & Handoffs",
     "actionType": "Spatial Docking",
     "targetKeyword": "remotion pip dock animation",
-    "publishStatus": "draft",
+    "publishStatus": "published",
     "license": "Original / CutKit Public Release",
     "fps": 30,
     "durationInFrames": 90,
     "defaultStyle": "id1_yang",
     "defaultBg": "solid",
-    "summary": "Docks presenter view to the bottom-left while opening deck slides across the canvas.",
-    "seoDescription": "Draft Cohort 2 Remotion presenter window dock.",
+    "summary": "Shrinks the full-frame speaker camera cleanly into a bottom-left picture-in-picture dock while full-width slides take center stage.",
+    "seoDescription": "Free Remotion picture-in-picture presenter dock animation. Smoothly move a talking-head frame into a corner PiP slot for explainer tutorials.",
     "useCases": [
-      "Lecture & demo transitions"
+      "Opening hook → slide deck handoffs",
+      "Software tutorials & technical courses",
+      "Switching smoothly from A-roll to visual evidence"
     ],
-    "timingNotes": "Clean corner anchor.",
+    "timingNotes": "Docking transition runs from 0.7s to 1.55s using smoothstep; deck rises gently underneath starting at 0.95s.",
     "defaultProps": {
-      "speakerLabel": "Speaker",
-      "deckTitle": "Slide Deck",
-      "deckSub": "Automated Layout"
+      "speakerLabel": "Presenter Camera",
+      "deckTitle": "Why Automated Edits Stay Consistent",
+      "deckSub": "Slide takes focus while speaker docks cleanly"
     },
-    "editableFields": [],
+    "editableFields": [
+      {
+        "key": "speakerLabel",
+        "label": "Speaker Label"
+      },
+      {
+        "key": "deckTitle",
+        "label": "Deck Headline"
+      },
+      {
+        "key": "deckSub",
+        "label": "Deck Subtitle"
+      }
+    ],
     "relatedSlugs": [
-      "shrink-to-corner-handoff"
+      "shrink-to-corner-handoff",
+      "split-screen-dock",
+      "split-speaker-caption"
     ],
     "verifiedInLocalLibrary": true,
-    "codeSnippet": "import { Composition } from 'remotion';\nimport { H10WindowDockTemplate } from './templates/H10WindowDockTemplate';\n\nexport const DemoScene = () => (\n  <H10WindowDockTemplate\n    styleId=\"id1_yang\"\n    bgId=\"solid\"\n    orientation=\"16:9\"\n      speakerLabel={\"Speaker\"}\n      deckTitle={\"Slide Deck\"}\n      deckSub={\"Automated Layout\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H10-WindowDock\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
-    "agentPrompt": "Create a Remotion React component named `H10WindowDockTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Docks presenter view to the bottom-left while opening deck slides across the canvas.\nAction type: Spatial Docking\nTiming rule: Clean corner anchor.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
+    "codeSnippet": "import { Composition } from 'remotion';\nimport { H10WindowDockTemplate } from './templates/H10WindowDockTemplate';\n\nexport const DemoScene = () => (\n  <H10WindowDockTemplate\n    styleId=\"id1_yang\"\n    bgId=\"solid\"\n    orientation=\"16:9\"\n      speakerLabel={\"Presenter Camera\"}\n      deckTitle={\"Why Automated Edits Stay Consistent\"}\n      deckSub={\"Slide takes focus while speaker docks cleanly\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H10-WindowDock\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
+    "agentPrompt": "Create a Remotion React component named `H10WindowDockTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Shrinks the full-frame speaker camera cleanly into a bottom-left picture-in-picture dock while full-width slides take center stage.\nAction type: Spatial Docking\nTiming rule: Docking transition runs from 0.7s to 1.55s using smoothstep; deck rises gently underneath starting at 0.95s.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
   },
   {
     "sourceId": "H11-ApertureIris",
@@ -780,29 +827,42 @@
     "category": "Transitions & Handoffs",
     "actionType": "Mask Reveal",
     "targetKeyword": "remotion circle iris transition",
-    "publishStatus": "draft",
+    "publishStatus": "published",
     "license": "Original / CutKit Public Release",
     "fps": 30,
     "durationInFrames": 90,
     "defaultStyle": "ai_cobalt",
     "defaultBg": "solid",
-    "summary": "Expands a crisp circular mask from the center to introduce the next shot.",
-    "seoDescription": "Draft Cohort 2 Remotion iris mask reveal.",
+    "summary": "Expands a crisp circular clip-path mask from the center to pull viewers directly into the spotlight scene.",
+    "seoDescription": "Copy-paste Remotion circular aperture iris reveal transition using pure CSS clip-path. Zero external media required.",
     "useCases": [
-      "Logo & spotlight reveals"
+      "Spotlight & product reveal moments",
+      "Chapter transitions with focal energy",
+      "Logo and feature intros"
     ],
-    "timingNotes": "Radial clip-path expansion.",
+    "timingNotes": "Radial mask opens rapidly through the midpoint so there is zero dead gray frame.",
     "defaultProps": {
-      "prevTitle": "Before",
-      "nextTitle": "Spotlight"
+      "prevTitle": "Raw Notes & Chaos",
+      "nextTitle": "Structured Knowledge Hub"
     },
-    "editableFields": [],
+    "editableFields": [
+      {
+        "key": "prevTitle",
+        "label": "Before Title"
+      },
+      {
+        "key": "nextTitle",
+        "label": "Spotlight Title"
+      }
+    ],
     "relatedSlugs": [
-      "split-reveal-transition"
+      "split-reveal-transition",
+      "diagonal-slash-transition",
+      "zoom-push-transition"
     ],
     "verifiedInLocalLibrary": true,
-    "codeSnippet": "import { Composition } from 'remotion';\nimport { H11ApertureIrisTemplate } from './templates/H11ApertureIrisTemplate';\n\nexport const DemoScene = () => (\n  <H11ApertureIrisTemplate\n    styleId=\"ai_cobalt\"\n    bgId=\"solid\"\n    orientation=\"16:9\"\n      prevTitle={\"Before\"}\n      nextTitle={\"Spotlight\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H11-ApertureIris\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
-    "agentPrompt": "Create a Remotion React component named `H11ApertureIrisTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Expands a crisp circular mask from the center to introduce the next shot.\nAction type: Mask Reveal\nTiming rule: Radial clip-path expansion.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
+    "codeSnippet": "import { Composition } from 'remotion';\nimport { H11ApertureIrisTemplate } from './templates/H11ApertureIrisTemplate';\n\nexport const DemoScene = () => (\n  <H11ApertureIrisTemplate\n    styleId=\"ai_cobalt\"\n    bgId=\"solid\"\n    orientation=\"16:9\"\n      prevTitle={\"Raw Notes & Chaos\"}\n      nextTitle={\"Structured Knowledge Hub\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H11-ApertureIris\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
+    "agentPrompt": "Create a Remotion React component named `H11ApertureIrisTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Expands a crisp circular clip-path mask from the center to pull viewers directly into the spotlight scene.\nAction type: Mask Reveal\nTiming rule: Radial mask opens rapidly through the midpoint so there is zero dead gray frame.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
   },
   {
     "sourceId": "H12-FolderOpen",
@@ -812,29 +872,42 @@
     "category": "Transitions & Handoffs",
     "actionType": "Container Open",
     "targetKeyword": "remotion folder animation",
-    "publishStatus": "draft",
+    "publishStatus": "published",
     "license": "Original / CutKit Public Release",
     "fps": 30,
     "durationInFrames": 90,
     "defaultStyle": "id2_college",
     "defaultBg": "grid",
-    "summary": "Opens a resource folder tab metaphor into the actual asset view.",
-    "seoDescription": "Draft Cohort 2 Remotion folder open transition.",
+    "summary": "Unfolds a tactile resource folder metaphor into the full asset preview—ideal for toolkit launches and open-source packs.",
+    "seoDescription": "Free Remotion folder-open reveal animation component for showcasing templates, codebases, asset packs, and download bundles.",
     "useCases": [
-      "Toolkit reveals"
+      "Open-source repository & toolkit demos",
+      "Introducing downloadable packs or SOP bundles",
+      "Case study evidence reveals"
     ],
-    "timingNotes": "Tab lift then content expand.",
+    "timingNotes": "Folder flap lifts first as an anticipation cue before the inner title locks into reading position.",
     "defaultProps": {
-      "prevTitle": "Asset Pack",
-      "nextTitle": "14 Templates Ready"
+      "prevTitle": "Open-Source Asset Pack",
+      "nextTitle": "24 Remotion Templates Ready"
     },
-    "editableFields": [],
+    "editableFields": [
+      {
+        "key": "prevTitle",
+        "label": "Folder Label"
+      },
+      {
+        "key": "nextTitle",
+        "label": "Revealed Content"
+      }
+    ],
     "relatedSlugs": [
-      "card-to-full-expand"
+      "card-to-full-expand",
+      "stack-peel-transition",
+      "timeline-step-transition"
     ],
     "verifiedInLocalLibrary": true,
-    "codeSnippet": "import { Composition } from 'remotion';\nimport { H12FolderOpenTemplate } from './templates/H12FolderOpenTemplate';\n\nexport const DemoScene = () => (\n  <H12FolderOpenTemplate\n    styleId=\"id2_college\"\n    bgId=\"grid\"\n    orientation=\"16:9\"\n      prevTitle={\"Asset Pack\"}\n      nextTitle={\"14 Templates Ready\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H12-FolderOpen\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
-    "agentPrompt": "Create a Remotion React component named `H12FolderOpenTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Opens a resource folder tab metaphor into the actual asset view.\nAction type: Container Open\nTiming rule: Tab lift then content expand.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
+    "codeSnippet": "import { Composition } from 'remotion';\nimport { H12FolderOpenTemplate } from './templates/H12FolderOpenTemplate';\n\nexport const DemoScene = () => (\n  <H12FolderOpenTemplate\n    styleId=\"id2_college\"\n    bgId=\"grid\"\n    orientation=\"16:9\"\n      prevTitle={\"Open-Source Asset Pack\"}\n      nextTitle={\"24 Remotion Templates Ready\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H12-FolderOpen\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
+    "agentPrompt": "Create a Remotion React component named `H12FolderOpenTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Unfolds a tactile resource folder metaphor into the full asset preview—ideal for toolkit launches and open-source packs.\nAction type: Container Open\nTiming rule: Folder flap lifts first as an anticipation cue before the inner title locks into reading position.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
   },
   {
     "sourceId": "H13-GlitchSnap",
@@ -844,29 +917,42 @@
     "category": "Transitions & Handoffs",
     "actionType": "Glitch Cut",
     "targetKeyword": "remotion glitch transition react",
-    "publishStatus": "draft",
+    "publishStatus": "published",
     "license": "Original / CutKit Public Release",
     "fps": 30,
     "durationInFrames": 90,
     "defaultStyle": "id4_ip_gold",
     "defaultBg": "dark_grid",
-    "summary": "Brief RGB/slice snap cut tuned for AI coding and tech news hooks.",
-    "seoDescription": "Draft Cohort 2 Remotion glitch snap transition.",
+    "summary": "Executes a tight, controlled slice-offset snap cut engineered for AI coding updates, benchmarks, and high-energy news hooks.",
+    "seoDescription": "Free open-source Remotion glitch snap transition component built in pure React/CSS. Ideal for AI news and developer videos.",
     "useCases": [
-      "High-tempo tech intros"
+      "AI model launch & benchmark comparisons",
+      "Version upgrades (v1.0 → v2.0)",
+      "Fast-paced short-form tech hooks"
     ],
-    "timingNotes": "Tight 4–6 frame glitch burst.",
+    "timingNotes": "Glitch jitter stays tight inside a brief transition window so headlines stay crisp and readable afterward.",
     "defaultProps": {
-      "prevTitle": "v1.0 Manual",
-      "nextTitle": "v2.0 Agentic"
+      "prevTitle": "v1.0 · Manual Timeline",
+      "nextTitle": "v2.0 · Agentic Pipeline"
     },
-    "editableFields": [],
+    "editableFields": [
+      {
+        "key": "prevTitle",
+        "label": "Before Label"
+      },
+      {
+        "key": "nextTitle",
+        "label": "After Label"
+      }
+    ],
     "relatedSlugs": [
-      "wipe-curtain-transition"
+      "wipe-curtain-transition",
+      "diagonal-slash-transition",
+      "kinetic-caption-bar"
     ],
     "verifiedInLocalLibrary": true,
-    "codeSnippet": "import { Composition } from 'remotion';\nimport { H13GlitchSnapTemplate } from './templates/H13GlitchSnapTemplate';\n\nexport const DemoScene = () => (\n  <H13GlitchSnapTemplate\n    styleId=\"id4_ip_gold\"\n    bgId=\"dark_grid\"\n    orientation=\"16:9\"\n      prevTitle={\"v1.0 Manual\"}\n      nextTitle={\"v2.0 Agentic\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H13-GlitchSnap\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
-    "agentPrompt": "Create a Remotion React component named `H13GlitchSnapTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Brief RGB/slice snap cut tuned for AI coding and tech news hooks.\nAction type: Glitch Cut\nTiming rule: Tight 4–6 frame glitch burst.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
+    "codeSnippet": "import { Composition } from 'remotion';\nimport { H13GlitchSnapTemplate } from './templates/H13GlitchSnapTemplate';\n\nexport const DemoScene = () => (\n  <H13GlitchSnapTemplate\n    styleId=\"id4_ip_gold\"\n    bgId=\"dark_grid\"\n    orientation=\"16:9\"\n      prevTitle={\"v1.0 · Manual Timeline\"}\n      nextTitle={\"v2.0 · Agentic Pipeline\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H13-GlitchSnap\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
+    "agentPrompt": "Create a Remotion React component named `H13GlitchSnapTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Executes a tight, controlled slice-offset snap cut engineered for AI coding updates, benchmarks, and high-energy news hooks.\nAction type: Glitch Cut\nTiming rule: Glitch jitter stays tight inside a brief transition window so headlines stay crisp and readable afterward.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
   },
   {
     "sourceId": "H14-DiagonalSlash",
@@ -876,29 +962,42 @@
     "category": "Transitions & Handoffs",
     "actionType": "Directional Wipe",
     "targetKeyword": "remotion diagonal wipe transition",
-    "publishStatus": "draft",
+    "publishStatus": "published",
     "license": "Original / CutKit Public Release",
     "fps": 30,
     "durationInFrames": 90,
     "defaultStyle": "id1_yang",
     "defaultBg": "solid",
-    "summary": "Angled two-tone sweep across the canvas for snappy segment breaks.",
-    "seoDescription": "Draft Cohort 2 Remotion diagonal slash transition.",
+    "summary": "Sweeps an angled two-tone blade across the frame to split Hook from Proof with sharp editorial energy.",
+    "seoDescription": "Interactive Remotion diagonal wipe slash transition component with customizable copy, colors, and copy-paste React code.",
     "useCases": [
-      "Sporty or fast-paced promos"
+      "Fast-paced promo reels & Shorts",
+      "Pivot points from problem to metric proof",
+      "Contrasting chapter dividers"
     ],
-    "timingNotes": "Skewed polygon wipe.",
+    "timingNotes": "Skewed wipe crosses the screen decisively in ~0.6s with crisp foreground settling.",
     "defaultProps": {
-      "prevTitle": "Hook",
-      "nextTitle": "Proof"
+      "prevTitle": "Traffic Spike · +300%",
+      "nextTitle": "Check Organic Retention"
     },
-    "editableFields": [],
+    "editableFields": [
+      {
+        "key": "prevTitle",
+        "label": "Outgoing Headline"
+      },
+      {
+        "key": "nextTitle",
+        "label": "Incoming Headline"
+      }
+    ],
     "relatedSlugs": [
-      "wipe-curtain-transition"
+      "wipe-curtain-transition",
+      "glitch-snap-transition",
+      "aperture-iris-transition"
     ],
     "verifiedInLocalLibrary": true,
-    "codeSnippet": "import { Composition } from 'remotion';\nimport { H14DiagonalSlashTemplate } from './templates/H14DiagonalSlashTemplate';\n\nexport const DemoScene = () => (\n  <H14DiagonalSlashTemplate\n    styleId=\"id1_yang\"\n    bgId=\"solid\"\n    orientation=\"16:9\"\n      prevTitle={\"Hook\"}\n      nextTitle={\"Proof\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H14-DiagonalSlash\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
-    "agentPrompt": "Create a Remotion React component named `H14DiagonalSlashTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Angled two-tone sweep across the canvas for snappy segment breaks.\nAction type: Directional Wipe\nTiming rule: Skewed polygon wipe.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
+    "codeSnippet": "import { Composition } from 'remotion';\nimport { H14DiagonalSlashTemplate } from './templates/H14DiagonalSlashTemplate';\n\nexport const DemoScene = () => (\n  <H14DiagonalSlashTemplate\n    styleId=\"id1_yang\"\n    bgId=\"solid\"\n    orientation=\"16:9\"\n      prevTitle={\"Traffic Spike · +300%\"}\n      nextTitle={\"Check Organic Retention\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H14-DiagonalSlash\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
+    "agentPrompt": "Create a Remotion React component named `H14DiagonalSlashTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Sweeps an angled two-tone blade across the frame to split Hook from Proof with sharp editorial energy.\nAction type: Directional Wipe\nTiming rule: Skewed wipe crosses the screen decisively in ~0.6s with crisp foreground settling.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
   },
   {
     "sourceId": "H15-StackPeel",
@@ -908,29 +1007,42 @@
     "category": "Transitions & Handoffs",
     "actionType": "Stack Peel",
     "targetKeyword": "remotion card peel animation",
-    "publishStatus": "draft",
+    "publishStatus": "published",
     "license": "Original / CutKit Public Release",
     "fps": 30,
     "durationInFrames": 90,
     "defaultStyle": "id1_yang",
     "defaultBg": "cream_aura",
-    "summary": "Peels the top card away to uncover the next card seated underneath.",
-    "seoDescription": "Draft Cohort 2 Remotion stack peel transition.",
+    "summary": "Peels the top card cleanly away to uncover the next card waiting directly underneath—perfect for ranked lists and tips.",
+    "seoDescription": "Free Remotion card stack peel animation component for listicles, top-3 breakdowns, and step-by-step explainer decks.",
     "useCases": [
-      "Countdown lists & top-3 decks"
+      "Countdown & Top-3 tip videos",
+      "Flashcard educational decks",
+      "Sequential takeaway recaps"
     ],
-    "timingNotes": "Rotate + translate exit.",
+    "timingNotes": "Outgoing card lifts with subtle rotation while the underlying card scales up smoothly from 0.96 to 1.0.",
     "defaultProps": {
-      "prevTitle": "Tip #1",
-      "nextTitle": "Tip #2"
+      "prevTitle": "Rule 01 · Hook in 2 Seconds",
+      "nextTitle": "Rule 02 · Hold Conclusions Still"
     },
-    "editableFields": [],
+    "editableFields": [
+      {
+        "key": "prevTitle",
+        "label": "Top Card Title"
+      },
+      {
+        "key": "nextTitle",
+        "label": "Next Card Title"
+      }
+    ],
     "relatedSlugs": [
-      "card-flip-3d-transition"
+      "card-flip-3d-transition",
+      "folder-open-transition",
+      "slide-swap-transition"
     ],
     "verifiedInLocalLibrary": true,
-    "codeSnippet": "import { Composition } from 'remotion';\nimport { H15StackPeelTemplate } from './templates/H15StackPeelTemplate';\n\nexport const DemoScene = () => (\n  <H15StackPeelTemplate\n    styleId=\"id1_yang\"\n    bgId=\"cream_aura\"\n    orientation=\"16:9\"\n      prevTitle={\"Tip #1\"}\n      nextTitle={\"Tip #2\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H15-StackPeel\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
-    "agentPrompt": "Create a Remotion React component named `H15StackPeelTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Peels the top card away to uncover the next card seated underneath.\nAction type: Stack Peel\nTiming rule: Rotate + translate exit.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
+    "codeSnippet": "import { Composition } from 'remotion';\nimport { H15StackPeelTemplate } from './templates/H15StackPeelTemplate';\n\nexport const DemoScene = () => (\n  <H15StackPeelTemplate\n    styleId=\"id1_yang\"\n    bgId=\"cream_aura\"\n    orientation=\"16:9\"\n      prevTitle={\"Rule 01 · Hook in 2 Seconds\"}\n      nextTitle={\"Rule 02 · Hold Conclusions Still\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H15-StackPeel\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
+    "agentPrompt": "Create a Remotion React component named `H15StackPeelTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Peels the top card cleanly away to uncover the next card waiting directly underneath—perfect for ranked lists and tips.\nAction type: Stack Peel\nTiming rule: Outgoing card lifts with subtle rotation while the underlying card scales up smoothly from 0.96 to 1.0.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
   },
   {
     "sourceId": "H16-CrossFadeZoom",
@@ -940,29 +1052,42 @@
     "category": "Transitions & Handoffs",
     "actionType": "Cross-Dissolve",
     "targetKeyword": "remotion crossfade zoom",
-    "publishStatus": "draft",
+    "publishStatus": "published",
     "license": "Original / CutKit Public Release",
     "fps": 30,
     "durationInFrames": 90,
     "defaultStyle": "id2_college",
     "defaultBg": "solid",
-    "summary": "Gentle scale drift combined with opacity crossfade for calm essays.",
-    "seoDescription": "Draft Cohort 2 Remotion subtle cross-fade zoom.",
+    "summary": "Pairs a restrained depth scale drift with an opacity crossfade for calm documentary essays and reflective voiceovers.",
+    "seoDescription": "Minimalist Remotion cross-fade depth zoom transition component for calm video essays, lectures, and storytelling.",
     "useCases": [
-      "Documentary essays & reflections"
+      "Documentary & essay chapter breaks",
+      "Quiet pacing moments between dense slides",
+      "Podcast video segments"
     ],
-    "timingNotes": "Subtle 1.0 → 1.06 scale.",
+    "timingNotes": "Restrained scale drift avoids dizziness while keeping frame energy alive through the dissolve.",
     "defaultProps": {
-      "prevTitle": "Act I",
-      "nextTitle": "Act II"
+      "prevTitle": "Part I · What Didn’t Work",
+      "nextTitle": "Part II · The Clean System"
     },
-    "editableFields": [],
+    "editableFields": [
+      {
+        "key": "prevTitle",
+        "label": "Outgoing Act"
+      },
+      {
+        "key": "nextTitle",
+        "label": "Incoming Act"
+      }
+    ],
     "relatedSlugs": [
-      "zoom-push-transition"
+      "zoom-push-transition",
+      "blur-reveal-transition",
+      "quote-gold-card"
     ],
     "verifiedInLocalLibrary": true,
-    "codeSnippet": "import { Composition } from 'remotion';\nimport { H16CrossFadeZoomTemplate } from './templates/H16CrossFadeZoomTemplate';\n\nexport const DemoScene = () => (\n  <H16CrossFadeZoomTemplate\n    styleId=\"id2_college\"\n    bgId=\"solid\"\n    orientation=\"16:9\"\n      prevTitle={\"Act I\"}\n      nextTitle={\"Act II\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H16-CrossFadeZoom\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
-    "agentPrompt": "Create a Remotion React component named `H16CrossFadeZoomTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Gentle scale drift combined with opacity crossfade for calm essays.\nAction type: Cross-Dissolve\nTiming rule: Subtle 1.0 → 1.06 scale.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
+    "codeSnippet": "import { Composition } from 'remotion';\nimport { H16CrossFadeZoomTemplate } from './templates/H16CrossFadeZoomTemplate';\n\nexport const DemoScene = () => (\n  <H16CrossFadeZoomTemplate\n    styleId=\"id2_college\"\n    bgId=\"solid\"\n    orientation=\"16:9\"\n      prevTitle={\"Part I · What Didn’t Work\"}\n      nextTitle={\"Part II · The Clean System\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H16-CrossFadeZoom\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
+    "agentPrompt": "Create a Remotion React component named `H16CrossFadeZoomTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Pairs a restrained depth scale drift with an opacity crossfade for calm documentary essays and reflective voiceovers.\nAction type: Cross-Dissolve\nTiming rule: Restrained scale drift avoids dizziness while keeping frame energy alive through the dissolve.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
   },
   {
     "sourceId": "H17-HighlightExpand",
@@ -972,29 +1097,46 @@
     "category": "Transitions & Handoffs",
     "actionType": "Color Flood",
     "targetKeyword": "remotion highlight pill transition",
-    "publishStatus": "draft",
+    "publishStatus": "published",
     "license": "Original / CutKit Public Release",
     "fps": 30,
     "durationInFrames": 90,
     "defaultStyle": "ai_cobalt",
     "defaultBg": "solid",
-    "summary": "Stretches the emphasized keyword pill across the full frame to launch the next scene.",
-    "seoDescription": "Draft Cohort 2 Remotion highlight expand takeover.",
+    "summary": "Expands the emphasized keyword pill across the full frame to launch the next chapter—turning a single word into the entire stage.",
+    "seoDescription": "Open-source Remotion highlight pill expand transition. Turn an emphasized keyword directly into the next full-screen chapter card.",
     "useCases": [
-      "Turning a keyword into the next chapter title"
+      "Bridging a highlighted term straight into its definition",
+      "Keyword-driven educational explainers",
+      "Brand accent color floods"
     ],
-    "timingNotes": "Scale pill width/height to 100%.",
+    "timingNotes": "Highlight pill grows symmetrically to fill the viewport before unveiling the next chapter headline.",
     "defaultProps": {
-      "prevTitle": "Focus on automation",
+      "prevTitle": "Build around automation",
       "nextTitle": "Automation Architecture",
       "highlight": "automation"
     },
-    "editableFields": [],
+    "editableFields": [
+      {
+        "key": "prevTitle",
+        "label": "Sentence Copy"
+      },
+      {
+        "key": "highlight",
+        "label": "Highlighted Word"
+      },
+      {
+        "key": "nextTitle",
+        "label": "Next Chapter Title"
+      }
+    ],
     "relatedSlugs": [
-      "card-to-full-expand"
+      "card-to-full-expand",
+      "wipe-curtain-transition",
+      "pop-highlight-caption"
     ],
     "verifiedInLocalLibrary": true,
-    "codeSnippet": "import { Composition } from 'remotion';\nimport { H17HighlightExpandTemplate } from './templates/H17HighlightExpandTemplate';\n\nexport const DemoScene = () => (\n  <H17HighlightExpandTemplate\n    styleId=\"ai_cobalt\"\n    bgId=\"solid\"\n    orientation=\"16:9\"\n      prevTitle={\"Focus on automation\"}\n      nextTitle={\"Automation Architecture\"}\n      highlight={\"automation\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H17-HighlightExpand\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
-    "agentPrompt": "Create a Remotion React component named `H17HighlightExpandTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Stretches the emphasized keyword pill across the full frame to launch the next scene.\nAction type: Color Flood\nTiming rule: Scale pill width/height to 100%.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
+    "codeSnippet": "import { Composition } from 'remotion';\nimport { H17HighlightExpandTemplate } from './templates/H17HighlightExpandTemplate';\n\nexport const DemoScene = () => (\n  <H17HighlightExpandTemplate\n    styleId=\"ai_cobalt\"\n    bgId=\"solid\"\n    orientation=\"16:9\"\n      prevTitle={\"Build around automation\"}\n      nextTitle={\"Automation Architecture\"}\n      highlight={\"automation\"}\n  />\n);\n\nexport const Root = () => (\n  <Composition\n    id=\"H17-HighlightExpand\"\n    component={DemoScene}\n    durationInFrames={90}\n    fps={30}\n    width={1920}\n    height={1080}\n  />\n);",
+    "agentPrompt": "Create a Remotion React component named `H17HighlightExpandTemplate` (30 fps, 90 frames, 16:9 and 9:16 responsive).\n\nGoal: Expands the emphasized keyword pill across the full frame to launch the next chapter—turning a single word into the entire stage.\nAction type: Color Flood\nTiming rule: Highlight pill grows symmetrically to fill the viewport before unveiling the next chapter headline.\nConstraints:\n- Pure React + Remotion + inline styles (zero external images, fonts, or audio assets).\n- Expose editable props: styleId, bgId, orientation, customAccent, and scene copy props.\n- Use smooth ease-out / smoothstep interpolation so motion hits its mark quickly and settles cleanly for readability."
   }
 ]

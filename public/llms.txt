@@ -5,12 +5,12 @@
 Main site (English): https://cutkit-motion.pages.dev/
 Main site (Chinese): https://cutkit-motion.pages.dev/zh/
 Source repository: https://github.com/yangcunbang2026-web/cutkit
-Free Starter Pack ZIP (14 original TSX templates): https://cutkit-motion.pages.dev/downloads/cutkit-starter-templates.zip
+Free Starter Pack ZIP (24 original TSX templates): https://cutkit-motion.pages.dev/downloads/cutkit-starter-templates.zip
 
 ## Core Libraries
-- [Remotion Motion Templates](https://cutkit-motion.pages.dev/templates/): 14 original, zero-asset React/Remotion components with live `@remotion/player` preview, 16:9 / 9:16 toggle, theme presets, editable copy, TSX code, and AI agent prompts.
+- [Remotion Motion Templates](https://cutkit-motion.pages.dev/templates/): 24 original, zero-asset React/Remotion components with live `@remotion/player` preview, 16:9 / 9:16 toggle, theme presets, editable copy, TSX code, and AI agent prompts.
 - [中文模板库导览](https://cutkit-motion.pages.dev/zh/templates/)
-- [Motion Graphics Prompt Directory](https://cutkit-motion.pages.dev/prompts/): 24 curated MIT-licensed motion specs (Copyright © 2026 Shohei Ohtaki, `motion-prompt`) with timing and curve parameters.
+- [Motion Graphics Prompt Directory](https://cutkit-motion.pages.dev/prompts/): 40 curated MIT-licensed motion specs (Copyright © 2026 Shohei Ohtaki, `motion-prompt`) with timing and curve parameters.
 
 ## Free Browser Tools (100% Client-Side, Zero Upload)
 - [Bilingual EN/ZH SRT Merger & Alignment Tool](https://cutkit-motion.pages.dev/tools/bilingual-srt-tool/): Align English and Chinese SRT files by timestamp or index, swap top/bottom order, and export bilingual SRT, WebVTT, Markdown tables, or Remotion JSON.
@@ -24,3 +24,6 @@ Free Starter Pack ZIP (14 original TSX templates): https://cutkit-motion.pages.d
 - [Coding-Agent Video Automation (Claude Code / Codex + Remotion)](https://cutkit-motion.pages.dev/workflows/claude-code-codex-remotion-automation/)
 - [Zero-Cut Screen Recording & Focus Zoom Playbook](https://cutkit-motion.pages.dev/workflows/screen-recording-focus-handoffs/)
 - [Pre-Render Motion QA & Readability Gate](https://cutkit-motion.pages.dev/workflows/pre-render-motion-qa-audit/)
+- [Audio Mixing & SFX Rhythm Guide](https://cutkit-motion.pages.dev/workflows/talking-head-audio-mix-and-sfx/)
+- [Programmatic SRT-to-Video Architecture](https://cutkit-motion.pages.dev/workflows/programmatic-srt-to-video-architecture/)
+- [Open-Source Video Tool SEO Growth Flywheel](https://cutkit-motion.pages.dev/workflows/open-source-video-seo-flywheel/)

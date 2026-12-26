@@ -24,6 +24,18 @@ const ZH_LABELS: Record<string, { title: string; summary: string }> = {
     title: '渲染前动效 QA 与可读性检查单',
     summary: '在整片渲染前排查常量假运镜、字幕遮挡安全区、CPS 过快与接缝闪烁等高频问题。',
   },
+  'talking-head-audio-mix-and-sfx': {
+    title: '口播混音与 48kHz 音效节奏指南',
+    summary: '人声压稳后给 BGM 留出 12–14 dB 呼吸空间避免鼓点被压死，关键转场前导 2–4 帧轻音效。',
+  },
+  'programmatic-srt-to-video-architecture': {
+    title: 'SRT 到程序化视频架构（免费工具 + Remotion）',
+    summary: '把浏览器端双语字幕工具直接接进类型化 Remotion 模板，告别手动拖时间轴。',
+  },
+  'open-source-video-seo-flywheel': {
+    title: '开源视频工具站的出海 SEO 增长飞轮',
+    summary: '全开源零付费墙换取外链与 Star，联动短视频 Demo、llms.txt 和广告/联盟/赞助变现。',
+  },
 };
 
 export const metadata: Metadata = {

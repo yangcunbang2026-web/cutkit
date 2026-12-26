@@ -32,7 +32,7 @@ export default function ZhTemplatesPage() {
           download
           className="inline-flex shrink-0 items-center justify-center rounded-xl border border-emerald-500/40 bg-emerald-500/15 px-4 py-2.5 text-sm font-semibold text-emerald-200 transition hover:bg-emerald-500/25"
         >
-          免费下载 14 套 TSX 源码包 (.zip)
+          免费下载全部 24 套开源 TSX (.zip)
         </a>
       </div>
       <div className="mt-8">
