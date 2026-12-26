@@ -12,6 +12,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ['/workflows/', '/zh/workflows/'],
     ['/tools/bilingual-srt-tool/', '/zh/tools/bilingual-srt-tool/'],
     ['/tools/srt-pace-checker/', '/zh/tools/srt-pace-checker/'],
+    ['/tools/srt-line-splitter/', '/zh/tools/srt-line-splitter/'],
+    ['/tools/script-duration-calculator/', '/zh/tools/script-duration-calculator/'],
     ['/tools/remotion-timing-calculator/', '/zh/tools/remotion-timing-calculator/'],
   ];
 

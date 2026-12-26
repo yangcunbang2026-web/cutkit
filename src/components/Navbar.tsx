@@ -10,7 +10,16 @@ function getSwitchHref(pathname: string): { label: string; href: string } {
     const enPath = pathname.replace(/^\/zh/, '') || '/';
     return { label: 'EN', href: enPath };
   }
-  const zhSupported = ['/', '/templates/', '/workflows/', '/tools/srt-pace-checker/', '/tools/remotion-timing-calculator/', '/tools/bilingual-srt-tool/'];
+  const zhSupported = [
+    '/',
+    '/templates/',
+    '/workflows/',
+    '/tools/bilingual-srt-tool/',
+    '/tools/srt-pace-checker/',
+    '/tools/srt-line-splitter/',
+    '/tools/script-duration-calculator/',
+    '/tools/remotion-timing-calculator/',
+  ];
   const normalized = pathname.endsWith('/') ? pathname : `${pathname}/`;
   const target = zhSupported.includes(normalized) ? `/zh${normalized}` : '/zh/';
   return { label: '中文', href: target };

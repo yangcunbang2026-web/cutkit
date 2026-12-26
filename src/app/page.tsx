@@ -47,7 +47,7 @@ export default function HomePage() {
             { icon: Layers, label: 'Playable Templates (Cohort 1)', value: `${catalogMeta.publishedTemplateCount} TSX` },
             { icon: Sparkles, label: 'MIT Motion Prompts', value: `${catalogMeta.publishedPromptCount} Specs` },
             { icon: Workflow, label: 'Automation Playbooks', value: `${catalogMeta.workflowCount} Guides` },
-            { icon: Calculator, label: 'Free Browser Tools', value: '2 Tools' },
+            { icon: Calculator, label: 'Free Browser Tools', value: '5 Tools' },
           ].map(({ icon: Icon, label, value }) => (
             <div key={label} className="card-surface rounded-2xl p-4">
               <div className="flex items-center gap-2 text-xs text-zinc-400">
@@ -128,6 +128,48 @@ export default function HomePage() {
             <p className="mt-2 text-sm text-zinc-400 leading-relaxed">
               Convert seconds, milliseconds, and timecodes into exact frames across 24/25/30/60fps. Preview easing
               curves and copy typed `interpolate()` or `spring()` snippets immediately.
+            </p>
+          </Link>
+
+          <Link
+            href="/tools/bilingual-srt-tool/"
+            className="card-surface rounded-2xl p-6 transition hover:border-violet-500/50"
+          >
+            <Sparkles className="h-6 w-6 text-violet-400" />
+            <h3 className="mt-3 font-display text-xl font-semibold text-white">
+              Bilingual EN/ZH SRT Merger & Alignment
+            </h3>
+            <p className="mt-2 text-sm text-zinc-400 leading-relaxed">
+              Align English and Chinese subtitle tracks side-by-side locally, swap top/bottom order, and export
+              stacked SRT, WebVTT, Markdown tables, or Remotion JSON.
+            </p>
+          </Link>
+
+          <Link
+            href="/tools/srt-line-splitter/"
+            className="card-surface rounded-2xl p-6 transition hover:border-emerald-500/50"
+          >
+            <FileText className="h-6 w-6 text-emerald-400" />
+            <h3 className="mt-3 font-display text-xl font-semibold text-white">
+              SRT Line Splitter & LRC Converter
+            </h3>
+            <p className="mt-2 text-sm text-zinc-400 leading-relaxed">
+              Auto-split wide horizontal captions into readable 9:16 mobile cues with proportional timestamps, or
+              export straight to LRC and plain text.
+            </p>
+          </Link>
+
+          <Link
+            href="/tools/script-duration-calculator/"
+            className="card-surface rounded-2xl p-6 transition hover:border-violet-500/50"
+          >
+            <Calculator className="h-6 w-6 text-violet-400" />
+            <h3 className="mt-3 font-display text-xl font-semibold text-white">
+              Voiceover Script Duration Calculator
+            </h3>
+            <p className="mt-2 text-sm text-zinc-400 leading-relaxed">
+              Paste English, Chinese, or mixed scripts to estimate speaking duration, slow/fast pacing ranges, and
+              exact Remotion frame counts.
             </p>
           </Link>
         </div>

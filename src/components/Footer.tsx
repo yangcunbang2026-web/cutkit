@@ -59,6 +59,16 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/tools/srt-line-splitter/" className="hover:text-white transition">
+                  SRT Splitter & LRC
+                </Link>
+              </li>
+              <li>
+                <Link href="/tools/script-duration-calculator/" className="hover:text-white transition">
+                  Script Duration Calc
+                </Link>
+              </li>
+              <li>
                 <a
                   href="https://github.com/yangcunbang2026-web/cutkit"
                   target="_blank"

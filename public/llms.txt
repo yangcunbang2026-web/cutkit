@@ -17,6 +17,8 @@ Free Starter Pack ZIP (24 original TSX templates): https://cutkit-motion.pages.d
 - [中英双语字幕合并工具](https://cutkit-motion.pages.dev/zh/tools/bilingual-srt-tool/)
 - [SRT Pace Checker & WebVTT Converter](https://cutkit-motion.pages.dev/tools/srt-pace-checker/): Measure CPS/WPM reading speed, shift timestamps (ms), extract plain scripts, export WebVTT, and export Remotion frame JSON.
 - [Remotion Frame & Easing Calculator](https://cutkit-motion.pages.dev/tools/remotion-timing-calculator/): Convert seconds, ms, and timecodes into exact frames at 24/25/30/60fps and generate `interpolate()` / `spring()` code.
+- [Voiceover Script Duration Calculator](https://cutkit-motion.pages.dev/tools/script-duration-calculator/): Estimate speaking duration for English, Chinese, or mixed scripts and calculate exact Remotion `durationInFrames`.
+- [SRT Line Splitter & LRC Converter](https://cutkit-motion.pages.dev/tools/srt-line-splitter/): Auto-split long captions for 9:16 vertical videos and convert SRT to LRC or plain text.
 
 ## Automated Editing Workflows
 - [Audio-First AI Video Editing Pipeline](https://cutkit-motion.pages.dev/workflows/audio-first-remotion-pipeline/)

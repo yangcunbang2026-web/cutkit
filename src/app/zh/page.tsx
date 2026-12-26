@@ -57,7 +57,7 @@ export default function ZhHomePage() {
             { icon: Layers, label: '原创可交互模板', value: `${catalogMeta.publishedTemplateCount} 个` },
             { icon: Sparkles, label: 'MIT 动效提示词', value: `${catalogMeta.publishedPromptCount} 条` },
             { icon: Workflow, label: '自动化剪辑流程', value: `${catalogMeta.workflowCount} 套` },
-            { icon: Languages, label: '免费零上传工具', value: '3 款' },
+            { icon: Languages, label: '免费零上传工具', value: '5 款' },
           ].map(({ icon: Icon, label, value }) => (
             <div key={label} className="card-surface rounded-2xl p-4">
               <div className="flex items-center gap-2 text-xs text-zinc-400">
