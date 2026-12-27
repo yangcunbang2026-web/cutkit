@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Remotion Frame, Timecode & Spring Easing Calculator',
   description:
     'Convert seconds and milliseconds to exact video frames at 24/25/30/60fps. Preview easing curves and generate copy-paste Remotion interpolate() and spring() snippets.',
-  alternates: { canonical: `${SITE_URL}/tools/remotion-timing-calculator` },
+  alternates: { canonical: `${SITE_URL}/tools/remotion-timing-calculator/` },
 };
 
 export default function TimingCalcPage() {
@@ -17,7 +17,7 @@ export default function TimingCalcPage() {
     applicationCategory: 'DeveloperApplication',
     operatingSystem: 'Any (Browser-based)',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-    url: `${SITE_URL}/tools/remotion-timing-calculator`,
+    url: `${SITE_URL}/tools/remotion-timing-calculator/`,
   };
 
   return (

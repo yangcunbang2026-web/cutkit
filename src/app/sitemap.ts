@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         languages: {
           en: `${SITE_URL}${en}`,
           'zh-Hans': `${SITE_URL}${zh}`,
+          'x-default': `${SITE_URL}${en}`,
         },
       },
     },
@@ -39,6 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         languages: {
           en: `${SITE_URL}${en}`,
           'zh-Hans': `${SITE_URL}${zh}`,
+          'x-default': `${SITE_URL}${en}`,
         },
       },
     },

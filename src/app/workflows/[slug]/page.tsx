@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: wf.title,
     description: wf.seoDescription,
     keywords: [wf.targetKeyword, 'ai video editing', 'remotion workflow', 'automated editing'],
-    alternates: { canonical: `${SITE_URL}/workflows/${wf.slug}` },
+    alternates: { canonical: `${SITE_URL}/workflows/${wf.slug}/` },
   };
 }
 

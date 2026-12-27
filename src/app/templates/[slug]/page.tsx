@@ -17,11 +17,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `${tpl.title} — Remotion Template`,
     description: tpl.seoDescription,
     keywords: [tpl.targetKeyword, tpl.category, tpl.actionType, 'remotion', 'react video'],
-    alternates: { canonical: `${SITE_URL}/templates/${tpl.slug}` },
+    alternates: { canonical: `${SITE_URL}/templates/${tpl.slug}/` },
     openGraph: {
       title: `${tpl.title} | CutKit Remotion Library`,
       description: tpl.seoDescription,
-      url: `${SITE_URL}/templates/${tpl.slug}`,
+      url: `${SITE_URL}/templates/${tpl.slug}/`,
+      images: ['/og-image.png'],
     },
   };
 }
@@ -42,7 +43,7 @@ export default async function TemplateDetailPage({ params }: { params: Promise<{
     description: tpl.seoDescription,
     programmingLanguage: 'TypeScript',
     runtimePlatform: 'Remotion / React',
-    url: `${SITE_URL}/templates/${tpl.slug}`,
+    url: `${SITE_URL}/templates/${tpl.slug}/`,
     codeSampleType: 'code snippet',
     keywords: tpl.targetKeyword,
   };

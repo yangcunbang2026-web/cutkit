@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Free SRT Pace Checker, Script Extractor & Remotion JSON Tool',
   description:
     'Analyze SRT subtitle CPS/WPM reading speed, spot rushed cues, convert SRT to clean plain-text script, or export frame-indexed JSON for Remotion pipelines. Runs 100% in browser.',
-  alternates: { canonical: `${SITE_URL}/tools/srt-pace-checker` },
+  alternates: { canonical: `${SITE_URL}/tools/srt-pace-checker/` },
 };
 
 export default function SrtPaceCheckerPage() {
@@ -17,7 +17,7 @@ export default function SrtPaceCheckerPage() {
     applicationCategory: 'MultimediaApplication',
     operatingSystem: 'Any (Browser-based)',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-    url: `${SITE_URL}/tools/srt-pace-checker`,
+    url: `${SITE_URL}/tools/srt-pace-checker/`,
   };
 
   return (

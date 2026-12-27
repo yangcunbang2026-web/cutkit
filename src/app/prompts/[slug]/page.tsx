@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `${item.name} — Motion Graphics Prompt`,
     description: `${item.prompt} Includes ${item.spec.length} frame-level animation specifications for AI video coding agents.`,
     keywords: [item.targetKeyword, item.pack, 'motion graphics prompt', 'remotion prompt'],
-    alternates: { canonical: `${SITE_URL}/prompts/${item.slug}` },
+    alternates: { canonical: `${SITE_URL}/prompts/${item.slug}/` },
   };
 }
 
