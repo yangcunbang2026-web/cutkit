@@ -31,5 +31,5 @@ npm run ship             # Full export + starter pack + build (+ wrangler deploy
 
 ## Licensing & Attribution
 - Original CutKit code and templates (`H01`–`H18`, `Sub01`–`Sub06`) are released under the [MIT License](LICENSE) — free to use and adapt in personal and commercial video projects.
-- Curated motion prompt specs are attributed under the MIT License (Copyright © 2026 Shohei Ohtaki, `motion-prompt`).
+- Curated motion prompt specs are attributed under the MIT License (Copyright © 2026 Shohei Ohtaki, `motion-prompt`); see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - See [docs/seo-research-and-rollout.md](docs/seo-research-and-rollout.md), [docs/launch-and-backlink-kit.md](docs/launch-and-backlink-kit.md), and [docs/open-source-monetization-plan.md](docs/open-source-monetization-plan.md).
