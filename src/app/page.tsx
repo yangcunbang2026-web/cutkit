@@ -26,14 +26,14 @@ export default function HomePage() {
 
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
-              href="/templates"
+              href="/templates/"
               className="inline-flex items-center gap-2 rounded-xl bg-violet-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-violet-600/25 transition hover:bg-violet-500"
             >
               Browse {catalogMeta.publishedTemplateCount} Live Templates
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
-              href="/workflows"
+              href="/workflows/"
               className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-zinc-100 transition hover:bg-white/10"
             >
               Explore Editing Workflows
@@ -69,7 +69,7 @@ export default function HomePage() {
               Featured Remotion Templates
             </h2>
           </div>
-          <Link href="/templates" className="text-sm font-medium text-violet-300 hover:text-violet-200 transition">
+          <Link href="/templates/" className="text-sm font-medium text-violet-300 hover:text-violet-200 transition">
             View all {publishedTemplates.length} →
           </Link>
         </div>
@@ -104,7 +104,7 @@ export default function HomePage() {
         </h2>
         <div className="mt-6 grid gap-5 md:grid-cols-2">
           <Link
-            href="/tools/srt-pace-checker"
+            href="/tools/srt-pace-checker/"
             className="card-surface rounded-2xl p-6 transition hover:border-emerald-500/50"
           >
             <FileText className="h-6 w-6 text-emerald-400" />
@@ -184,7 +184,7 @@ export default function HomePage() {
               How to Build Automated Video Pipelines
             </h2>
           </div>
-          <Link href="/workflows" className="text-sm font-medium text-violet-300 hover:text-violet-200 transition">
+          <Link href="/workflows/" className="text-sm font-medium text-violet-300 hover:text-violet-200 transition">
             All workflows →
           </Link>
         </div>

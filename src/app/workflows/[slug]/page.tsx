@@ -51,7 +51,7 @@ export default async function WorkflowDetailPage({ params }: { params: Promise<{
       />
 
       <Link
-        href="/workflows"
+        href="/workflows/"
         className="inline-flex items-center gap-1.5 text-xs font-medium text-zinc-400 hover:text-white transition"
       >
         <ArrowLeft className="h-3.5 w-3.5" /> Back to workflows

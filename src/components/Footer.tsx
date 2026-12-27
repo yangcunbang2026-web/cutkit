@@ -23,17 +23,17 @@ export function Footer() {
             <p className="text-xs font-semibold uppercase tracking-wider text-zinc-400">Library</p>
             <ul className="mt-3 space-y-2 text-sm text-zinc-400">
               <li>
-                <Link href="/templates" className="hover:text-white transition">
+                <Link href="/templates/" className="hover:text-white transition">
                   Remotion Templates
                 </Link>
               </li>
               <li>
-                <Link href="/workflows" className="hover:text-white transition">
+                <Link href="/workflows/" className="hover:text-white transition">
                   Editing Workflows
                 </Link>
               </li>
               <li>
-                <Link href="/prompts" className="hover:text-white transition">
+                <Link href="/prompts/" className="hover:text-white transition">
                   Motion Prompts
                 </Link>
               </li>
@@ -44,7 +44,7 @@ export function Footer() {
             <p className="text-xs font-semibold uppercase tracking-wider text-zinc-400">Free Tools</p>
             <ul className="mt-3 space-y-2 text-sm text-zinc-400">
               <li>
-                <Link href="/tools/srt-pace-checker" className="hover:text-white transition">
+                <Link href="/tools/srt-pace-checker/" className="hover:text-white transition">
                   SRT Pace Checker
                 </Link>
               </li>
@@ -93,7 +93,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-zinc-500 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} CutKit. Templates published under CutKit Public Release.</p>
+          <p>© {new Date().getFullYear()} CutKit. Released under the MIT License.</p>
           <p>Curated motion prompt specs attributed under MIT License (© 2026 Shohei Ohtaki).</p>
         </div>
       </div>

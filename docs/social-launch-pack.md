@@ -13,7 +13,7 @@
 
 **简介（带自然回链）**：
 ```text
-I open-sourced 24 zero-asset React/Remotion motion templates (seamless transitions, 3D flips, karaoke captions) plus 3 zero-upload browser SRT tools—all 100% free.
+I open-sourced 24 zero-asset React/Remotion motion templates (seamless transitions, 3D flips, karaoke captions) plus 5 zero-upload browser SRT & timing tools—all 100% free.
 
 Live interactive playground (16:9 / 9:16 preview + copy TSX):
 https://cutkit-motion.pages.dev/templates/
@@ -57,7 +57,7 @@ What's inside (zero paywall, zero login):
 • 24 playable transitions & animated captions (16:9 / 9:16)
 • 40 MIT motion graphics prompt specs
 • 8 audio-first automated editing playbooks
-• 3 zero-upload browser tools (bilingual EN/ZH SRT merger, SRT pace/VTT tool, Remotion frame calculator)
+• 5 zero-upload browser tools (bilingual EN/ZH SRT merger, SRT pace/VTT, SRT line splitter/LRC, script duration calc, Remotion frame calculator)
 
 GitHub: https://github.com/yangcunbang2026-web/cutkit
 ```
